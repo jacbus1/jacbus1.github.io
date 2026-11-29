@@ -2,7 +2,7 @@
 
 p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.skill-buttons button,.button,.demo-controls label{font-size:.875rem}.terminal-header,.market-card span,.pillar b{font-size:.875rem}.eyebrow,.demo-chip,.hero-top,.experience-date,.experience-tag,.source-note,.market-footer,.image-caption,.image-toolbar,.tags span{font-size:.75rem}
 
-.market-showcase-callout{margin-top:36px;padding:28px;border:1px solid #625049;background:#1d1715;border-radius:7px;display:flex;gap:30px;align-items:center;justify-content:space-between}.market-showcase-callout h4{font-size:1.2rem;font-weight:500;margin:0 0 12px}.market-showcase-callout p{font-size:1rem;line-height:1.8;color:#bcaea9;margin:0;max-width:650px}.market-showcase-callout .project-links{flex-shrink:0;flex-direction:column;align-items:flex-start;gap:16px}@media(max-width:800px){.market-showcase-callout{padding:22px;align-items:flex-start;flex-direction:column;gap:24px}}
+
 
 .profile-credentials{margin:25px 0;padding:20px 0;border-block:1px solid var(--line)}.profile-credentials h3{font-size:1rem;font-weight:500;margin:0 0 12px}.profile-credentials p{font-size:.875rem;color:#a9b4c5;line-height:1.8;margin:10px 0}
 
@@ -98,3 +98,25 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   }
   .hero-copy h1 { font-size: clamp(2rem, 6.2vw, 3.8rem); }
 }
+
+.market-capture {
+  display: block;
+  overflow: hidden;
+  background: #11141a;
+  border: 1px solid #363941;
+  border-radius: 8px;
+}
+.market-capture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#portfolio-risk { margin-top: 3.5rem; }
+#portfolio-risk > h3 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.6rem, 3vw, 2.65rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -.04em;
+}
+.market-version .market-content { align-items: start; }
