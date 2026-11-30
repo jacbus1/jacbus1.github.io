@@ -1,0 +1,24 @@
+/* Shared type and alignment for all public pages. Nested text inherits its
+   parent's tier, including translated headings, links and inline emphasis. */
+:root {
+  --type-body: 1rem;
+  --type-section: 1.5rem;
+  --type-title: 2.5rem;
+  --page-gutter: clamp(16px, 5vw, 80px);
+}
+body { font-size:var(--type-body) !important }
+body :where(*):not(svg, svg *) { font-size:inherit !important }
+body :is(h1, .hero-name) { font-size:var(--type-title) !important; line-height:1.12 }
+body :is(h2,h3,h4,h5,h6) { font-size:var(--type-section) !important; line-height:1.25 }
+body :is(.section,.page,.aml-page,.header,.show-header,.footer) { padding-inline:var(--page-gutter) }
+.header .header-right {align-items:center}
+.header :is(.identity,.header-right a,#language,nav a) {display:inline-flex;align-items:center;min-height:44px;line-height:1.25}
+.header .contact-link {padding-block:0;border:0;text-decoration:underline;text-underline-offset:.28em}
+.header #language {padding-block:0}
+@media(max-width:800px){
+  .header nav {justify-content:space-between;align-items:center;gap:4px}
+  .header nav a {letter-spacing:normal}
+  .image-toolbar,.image-caption,.show-header {flex-wrap:wrap}
+  .tags,.project-links {flex-wrap:wrap}
+  main :is(h1,h2,h3,h4) {overflow-wrap:break-word}
+}
