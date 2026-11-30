@@ -1,7 +1,100 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AML Dashboard Overview · Jacky Huang</title><link rel="stylesheet" href="styles.css"></head>
-<body><main class="overview-page"><a class="text-link" href="index.html#work">← Back to portfolio</a>
-<h1>Crypto–Fiat AML Dashboard</h1>
-<p>Full overview of 50,000 synthetic alerts. Compare L1 and L2 queues, priority bands and risk categories in this saved demo.</p>
-<a class="text-link" href="assets/aml-overview-full.png">Open original-size overview</a>
-<img src="assets/aml-overview-full.png" alt="Full synthetic AML overview with collapsed filters, queue totals, risk priorities and category breakdowns"></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="Jacky Huang’s independent crypto and fiat AML workflow demo, from alert intake and evidence review to documented case decisions.">
+  <title>Crypto–Fiat AML Overview · Jacky Huang</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="aml-overview.css">
+  <script src="aml-overview.js" defer></script>
+</head>
+<body>
+  <main class="aml-page">
+    <nav class="aml-nav" aria-label="Portfolio" data-zh-aria="作品集">
+      <a class="text-link" id="aml-back" href="index.html#work" data-zh="← 返回作品集">← Back to portfolio</a>
+      <a class="aml-language" id="aml-language" href="?lang=zh" lang="zh-Hant" hreflang="zh-Hant" aria-label="繁體中文">繁體中文</a>
+    </nav>
+
+    <header class="aml-heading">
+      <p class="eyebrow" data-zh="合成數據示範">Synthetic demonstration</p>
+      <h1 data-zh="法幣及加密資產 AML 總覽">Crypto–Fiat AML Overview</h1>
+      <p data-zh="由警報分流至人工覆核，將客戶背景、交易活動及篩查結果連到可追溯的個案決策。">From alert triage to human review, the workflow links client context, transaction activity and screening results to a documented case decision.</p>
+    </header>
+
+    <section class="aml-workflow" aria-labelledby="aml-workflow-title">
+      <div class="aml-workflow-heading">
+        <h2 id="aml-workflow-title" data-zh="調查流程">Investigation workflow</h2>
+        <p data-zh="適用於不同 KYC、篩查及案件管理系統的通用設計。">Designed around KYC, screening and case-management systems an institution already uses.</p>
+      </div>
+
+      <ol class="aml-stages">
+        <li>
+          <h3 data-zh="分流警報">Triage alert</h3>
+          <p data-zh="接收警報或轉介，核對範圍及優先次序，再分配負責人。">Receive an alert or referral, check its scope and priority, and assign an owner.</p>
+        </li>
+        <li>
+          <h3 data-zh="核實證據">Verify evidence</h3>
+          <p data-zh="核對 KYC、法幣帳目、鏈上資金流及姓名篩查結果，標記資料缺口。">Check KYC, fiat ledgers, on-chain flows and name screening. Flag missing evidence.</p>
+        </li>
+        <li>
+          <h3 data-zh="評估及草擬">Assess and draft</h3>
+          <p data-zh="對照預期行為，將相關 AML 指標連到可核實事實，整理調查理據。">Compare activity with the expected profile, link AML indicators to facts and draft the rationale.</p>
+        </li>
+        <li class="aml-review">
+          <h3 data-zh="分析員覆核">Analyst review</h3>
+          <p data-zh="覆核證據、資料缺口及其他解釋，選擇個案處置。">Review the evidence, gaps and alternative explanations before selecting a disposition.</p>
+        </li>
+      </ol>
+
+      <div class="aml-decision">
+        <h3 data-zh="個案處置">Case disposition</h3>
+        <div class="aml-outcomes">
+          <details>
+            <summary data-zh="駁回">Dismiss</summary>
+            <p data-zh="記錄支持結案的證據及理據，交由覆核人員批准後結案。">Document the supporting evidence and closure rationale, then obtain reviewer approval.</p>
+          </details>
+          <details>
+            <summary data-zh="要求補證">Request evidence</summary>
+            <p data-zh="列明所欠資料、負責人及限期。收到資料後，返回相關調查步驟。">Record the missing evidence, an owner and a due date. Resume the affected review step on receipt.</p>
+          </details>
+          <details>
+            <summary data-zh="持續監察">Continue monitoring</summary>
+            <p data-zh="記錄監察原因、負責人和下次覆核日期。">Record the monitoring rationale, owner and next review date.</p>
+          </details>
+          <details class="aml-escalate">
+            <summary data-zh="升級覆核">Escalate</summary>
+            <p data-zh="完成質量覆核並附上證據，由獲授權團隊決定是否申報。">Complete quality review and attach the evidence. The authorized team makes the filing decision.</p>
+          </details>
+        </div>
+      </div>
+
+      <p class="aml-record"><strong data-zh="案件管理系統">Case dashboard</strong><span data-zh="記錄證據來源、處置理據、審批及後續行動。">Records evidence references, rationale, approvals and follow-up.</span></p>
+    </section>
+
+    <section class="aml-demo-scope" aria-labelledby="aml-demo-title">
+      <h2 id="aml-demo-title" data-zh="示範功能">What the demo covers</h2>
+      <div class="aml-capabilities">
+        <div>
+          <h3 data-zh="交易監察">Transaction monitoring</h3>
+          <p data-zh="用虛構交易測試警報、指標同分析員覆核。">Synthetic transactions illustrate alert triggers, evidence and analyst review.</p>
+        </div>
+        <div>
+          <h3 data-zh="模擬數據分析">Simulated analytics</h3>
+          <p data-zh="以 50,000 筆虛構警報演示趨勢、篩選、敞口及處置結果。">50,000 generated alerts demonstrate trends, filtering, exposure and dispositions.</p>
+        </div>
+        <div>
+          <h3 data-zh="回饋與回歸測試">Feedback and regression</h3>
+          <p data-zh="用覆核回饋建議優先查證的項目。通過回歸測試的建議由負責人批准。">Review feedback informs evidence-priority proposals. Passing proposals require owner approval.</p>
+        </div>
+      </div>
+      <div class="aml-links">
+        <a class="button primary" id="aml-demo-link" href="index.html#aml-demo" data-zh="試用公開 Demo">Try the public demo</a>
+        <a class="text-link" href="assets/aml-overview-full.png" data-zh="查看 Dashboard 截圖">View dashboard screenshot</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
