@@ -23,5 +23,4 @@ if (chinese) {
   language.setAttribute('aria-label', 'English');
 
   document.getElementById('aml-back').href = 'index.html?lang=zh#work';
-  document.getElementById('aml-demo-link').href = 'index.html?lang=zh#aml-demo';
 }

@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="aml-overview.css">
-  <script src="aml-overview.js" defer></script>
+  <script src="aml-overview.js?v=20261129" defer></script>
 </head>
 <body>
   <main class="aml-page">
@@ -27,25 +27,25 @@
     <section class="aml-workflow" aria-labelledby="aml-workflow-title">
       <div class="aml-workflow-heading">
         <h2 id="aml-workflow-title" data-zh="調查流程">Investigation workflow</h2>
-        <p data-zh="適用於不同 KYC、篩查及案件管理系統的通用設計。">Designed around KYC, screening and case-management systems an institution already uses.</p>
+        <p data-zh="以資料類型及可追溯的證據紀錄為基礎，可配合機構既有系統。">The workflow uses evidence types and traceable records so it can work with an institution’s existing systems.</p>
       </div>
 
       <ol class="aml-stages">
         <li>
-          <h3 data-zh="分流警報">Triage alert</h3>
-          <p data-zh="接收警報或轉介，核對範圍及優先次序，再分配負責人。">Receive an alert or referral, check its scope and priority, and assign an owner.</p>
+          <h3 data-zh="L1 · 警報分流">L1 · Alert triage</h3>
+          <p data-zh="核對觸發原因、影響範圍、風險優先級及重複警報。指定負責人，並將需要深入調查的警報轉交 L2。">Check the trigger, scope, priority and duplicate alerts. Assign an owner and route alerts that require further investigation to L2.</p>
         </li>
         <li>
-          <h3 data-zh="核實證據">Verify evidence</h3>
-          <p data-zh="核對 KYC、法幣帳目、鏈上資金流及姓名篩查結果，標記資料缺口。">Check KYC, fiat ledgers, on-chain flows and name screening. Flag missing evidence.</p>
+          <h3 data-zh="L2 · 證據核實">L2 · Evidence review</h3>
+          <p data-zh="核對客戶背景、法幣帳目、鏈上交易及篩查結果。比對金額與日期，標記缺失和互相矛盾的資料。">Review client records, fiat ledgers, on-chain transactions and screening results. Reconcile amounts and dates and flag gaps or conflicting evidence.</p>
         </li>
         <li>
-          <h3 data-zh="評估及草擬">Assess and draft</h3>
-          <p data-zh="對照預期行為，將相關 AML 指標連到可核實事實，整理調查理據。">Compare activity with the expected profile, link AML indicators to facts and draft the rationale.</p>
+          <h3 data-zh="評估與記錄">Assess and document</h3>
+          <p data-zh="對照客戶預期活動，把每項風險指標連到具體證據。分開記錄已核實的事實、推論和替代解釋。">Compare activity with the expected profile and link each relevant risk indicator to evidence. Separate verified facts, inferences and alternative explanations.</p>
         </li>
         <li class="aml-review">
-          <h3 data-zh="分析員覆核">Analyst review</h3>
-          <p data-zh="覆核證據、資料缺口及其他解釋，選擇個案處置。">Review the evidence, gaps and alternative explanations before selecting a disposition.</p>
+          <h3 data-zh="人工品質覆核">Manual quality review</h3>
+          <p data-zh="覆核證據是否完整、處置理據是否成立。升級時附上個案編號及資金流證據。">Check evidence completeness and the disposition rationale. Attach a case reference and fund-flow evidence for escalations.</p>
         </li>
       </ol>
 
@@ -53,8 +53,8 @@
         <h3 data-zh="個案處置">Case disposition</h3>
         <div class="aml-outcomes">
           <details>
-            <summary data-zh="駁回">Dismiss</summary>
-            <p data-zh="記錄支持結案的證據及理據，交由覆核人員批准後結案。">Document the supporting evidence and closure rationale, then obtain reviewer approval.</p>
+            <summary data-zh="結案">Close</summary>
+            <p data-zh="記錄支持結案的證據及理據，完成適用的品質覆核。">Record the evidence and rationale for closure and complete the applicable quality review.</p>
           </details>
           <details>
             <summary data-zh="要求補證">Request evidence</summary>
@@ -71,7 +71,7 @@
         </div>
       </div>
 
-      <p class="aml-record"><strong data-zh="案件管理系統">Case dashboard</strong><span data-zh="記錄證據來源、處置理據、審批及後續行動。">Records evidence references, rationale, approvals and follow-up.</span></p>
+      <p class="aml-record"><strong data-zh="個案稽核紀錄">Case audit trail</strong><span data-zh="保留證據類型、參考編號、擷取時間及核實狀態，連同處置理據、覆核結果和後續行動。">Record the evidence type, reference, capture time and verification status alongside the rationale, review outcome and follow-up.</span></p>
     </section>
 
     <section class="aml-demo-scope" aria-labelledby="aml-demo-title">
@@ -79,20 +79,19 @@
       <div class="aml-capabilities">
         <div>
           <h3 data-zh="交易監察">Transaction monitoring</h3>
-          <p data-zh="用虛構交易測試警報、指標同分析員覆核。">Synthetic transactions illustrate alert triggers, evidence and analyst review.</p>
+          <p data-zh="以虛構交易展示警報觸發、風險指標和分析員覆核。">Synthetic transactions illustrate alert triggers, risk indicators and analyst review.</p>
         </div>
         <div>
           <h3 data-zh="模擬數據分析">Simulated analytics</h3>
-          <p data-zh="以 50,000 筆虛構警報演示趨勢、篩選、敞口及處置結果。">50,000 generated alerts demonstrate trends, filtering, exposure and dispositions.</p>
+          <p data-zh="總覽展示 50,000 筆合成警報。分析頁用另一組合成資料展示趨勢、風險類別及處置結果。">The overview shows 50,000 synthetic alerts. A separate synthetic dataset powers the analytics for trends, risk categories and dispositions.</p>
         </div>
         <div>
           <h3 data-zh="回饋與回歸測試">Feedback and regression</h3>
-          <p data-zh="用覆核回饋建議優先查證的項目。通過回歸測試的建議由負責人批准。">Review feedback informs evidence-priority proposals. Passing proposals require owner approval.</p>
+          <p data-zh="把覆核回饋用於建議優先查證的項目；獨立合成資料的回歸測試通過後，需要由負責人批准才可啟用。">Review feedback informs proposals for what to check first. A proposal must pass regression checks on separate synthetic data and receive owner approval before activation.</p>
         </div>
       </div>
       <div class="aml-links">
-        <a class="button primary" id="aml-demo-link" href="index.html#aml-demo" data-zh="試用公開 Demo">Try the public demo</a>
-        <a class="text-link" href="assets/aml-overview-full.png" data-zh="查看 Dashboard 截圖">View dashboard screenshot</a>
+        <a class="text-link" href="assets/aml-dashboard-overview.webp" data-zh="查看 Dashboard 截圖">View dashboard screenshot</a>
       </div>
     </section>
   </main>
