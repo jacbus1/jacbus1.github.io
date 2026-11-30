@@ -136,3 +136,32 @@
 }
 
 .aml-views[hidden], .aml-workflow[hidden], .aml-sources li::after { display: none; }
+
+.aml-capture {
+  margin-top: 32px;
+  scroll-margin-top: 20px;
+}
+
+.aml-capture h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.aml-capture figure { max-width: 1010px; margin: 0; }
+.aml-capture a { display: block; }
+.aml-capture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.aml-capture figcaption {
+  margin-top: 9px;
+  color: #b9bdc5;
+  font-size: .86rem;
+  line-height: 1.5;
+}

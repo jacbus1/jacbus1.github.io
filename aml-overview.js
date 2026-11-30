@@ -14,6 +14,9 @@ if (chinese) {
   for (const element of document.querySelectorAll('[data-zh-aria]')) {
     element.setAttribute('aria-label', element.dataset.zhAria);
   }
+  for (const image of document.querySelectorAll('[data-zh-alt]')) {
+    image.alt = image.dataset.zhAlt;
+  }
 
   language.textContent = 'English';
   language.lang = 'en';
