@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0c"><meta name="description" content="Jacky Huang, Senior AML Analyst focused on fiat and crypto investigations and former MLRO at a Canadian money services business."><meta property="og:title" content="Jacky Huang · Senior AML Analyst | Fiat &amp; Crypto Investigations"><meta property="og:description" content="From complex financial crime questions to clear, useful systems. Professional portfolio and independent demo projects."><title>Jacky Huang · Senior AML Analyst | Fiat &amp; Crypto Investigations</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=aml-recruiter"><script src="app.js?v=aml-use-case" defer></script></head><body>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090a0c"><meta name="description" content="Jacky Huang, Senior AML Analyst focused on fiat and crypto investigations and former MLRO at a Canadian money services business."><meta property="og:title" content="Jacky Huang · Senior AML Analyst | Fiat &amp; Crypto Investigations"><meta property="og:description" content="From complex financial crime questions to clear, useful systems. Professional portfolio and independent demo projects."><title>Jacky Huang · Senior AML Analyst | Fiat &amp; Crypto Investigations</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=aml-recruiter"><script src="app.js?v=aml-case-review" defer></script><link rel="canonical" href="https://jacbus1.github.io/"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://jacbus1.github.io/", "mainEntity": {"@type": "Person", "name": "Jacky Huang", "url": "https://jacbus1.github.io/", "jobTitle": "Senior AML Analyst – Financial Crime", "sameAs": ["https://www.linkedin.com/in/jacky-huang-ca/"], "knowsAbout": ["Fiat and cryptocurrency transaction monitoring", "Anti-money laundering investigations", "Fraud investigations", "Financial crime data analytics"]}}</script></head><body>
 <a class="skip" href="#main">Skip to content</a><header class="header"><a class="identity" href="#home" aria-label="Jacky Huang, home">JH<span class="identity-dot"></span></a><nav aria-label="Main navigation"><a href="#work" data-i18n="navWork">Selected work</a><a href="#about" data-i18n="navAbout">About</a><a href="#experience" data-i18n="navExperience">Experience</a><a href="#toolkit" data-i18n="navToolkit">Toolkit</a></nav><div class="header-right"><button id="language" aria-label="Switch to Traditional Chinese">中文</button><a class="contact-link" href="https://www.linkedin.com/in/jacky-huang-ca/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></header>
 <main id="main"><section class="hero section" id="home"><div class="hero-top"><span data-i18n="location">GREATER TORONTO AREA · CANADA</span><span data-i18n="discipline">COMPLIANCE / AML / RISK</span><span class="year">PORTFOLIO · 2026</span></div><div class="hero-grid">
   <p class="hero-name">Jacky Huang</p>
@@ -20,24 +20,24 @@
   <header>
     <p class="eyebrow" data-i18n="amlCaseLabel">Synthetic use case</p>
     <h3 id="aml-case-heading" data-i18n="amlCaseTitle">Fiat/Crypto AML Case Triage and Investigations</h3>
-    <p class="aml-case-result" data-i18n="amlCaseResult">Direct and indirect exposure, from alert triage through analyst review and disposition.</p>
+    <p class="aml-case-result" data-i18n="amlCaseResult">This synthetic case shows how an analyst decides whether unusual activity warrants escalation. The review connects customer due diligence, fiat payment records and blockchain evidence.</p>
   </header>
   <ol class="aml-case-steps">
     <li>
-      <h4 data-i18n="amlCaseTriggerLabel">Alert triage</h4>
-      <p data-i18n="amlCaseTrigger">Review what triggered the alert, the transaction direction and any related cases. Set the review scope and assign an owner.</p>
+      <h4 data-i18n="amlCaseTriggerLabel">Scope the alert</h4>
+      <p data-i18n="amlCaseTrigger">Identify the activity that triggered the alert. Review the customer’s expected activity and prior cases to decide which accounts, dates and counterparties to examine.</p>
     </li>
     <li>
-      <h4 data-i18n="amlCaseDirectLabel">Direct exposure</h4>
-      <p data-i18n="amlCaseDirect">In this example, the immediate transaction counterparty is a risk-tagged wallet. Verify the transaction hash, address match, direction and attribution before assessing the exposure.</p>
+      <h4 data-i18n="amlCaseDirectLabel">Reconstruct the flow of funds</h4>
+      <p data-i18n="amlCaseDirect">Build a timeline from deposits, transfers and withdrawals. In AML-DEMO-03, CAD 21,600 of CAD 24,000 received moved to a crypto exchange within 52 minutes of the final deposit.</p>
     </li>
     <li>
-      <h4 data-i18n="amlCaseIndirectLabel">Indirect exposure</h4>
-      <p data-i18n="amlCaseIndirect">In AML-DEMO-03, CAD 21,600 of CAD 24,000 received moved to a crypto exchange within 52 minutes of the final deposit. The tracing graph showed a risk-tagged cluster two hops from the withdrawal wallet. The analyst recorded the indirect link and left wallet ownership unresolved.</p>
+      <h4 data-i18n="amlCaseIndirectLabel">Weigh the evidence</h4>
+      <p data-i18n="amlCaseIndirect">Compare the payment pattern with the customer profile and consider plausible explanations. For crypto transfers, distinguish direct from indirect exposure. Here, a tagged cluster was two hops away and wallet ownership remained unverified.</p>
     </li>
     <li>
-      <h4 data-i18n="amlCaseDecisionLabel">Disposition and QC</h4>
-      <p data-i18n="amlCaseDecision">Document the rationale for dismissal, requesting evidence, continued monitoring or escalation. In AML-DEMO-03, QC checked the transaction records and profile mismatch before the case went to an authorized reviewer for a filing decision.</p>
+      <h4 data-i18n="amlCaseDecisionLabel">Document the decision and review it</h4>
+      <p data-i18n="amlCaseDecision">Record the evidence, remaining questions and reason to close, monitor, request information or escalate. In this example, QC checked the records and profile mismatch before an authorized reviewer considered whether to file a suspicious transaction report (STR).</p>
     </li>
   </ol>
   <p class="aml-case-scope" data-i18n="amlCaseOwnership">I defined the triage, evidence review and manual QC steps and prototyped them in the dashboard. The 50,000 alerts shown below represent synthetic test volume.</p>
