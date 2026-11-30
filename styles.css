@@ -129,3 +129,11 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
 }
 
 .aml-system-showcase h4 { margin: 0; font-size: .95rem; font-weight: 600; letter-spacing: 0; }
+
+.market-dashboard-preview { margin: 0; }
+.market-dashboard-preview figcaption {
+  margin-top: 9px;
+  color: #aeb7c5;
+  font-size: .86rem;
+  line-height: 1.5;
+}
