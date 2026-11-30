@@ -1,142 +1,208 @@
 .aml-page {
-  width: min(1240px, 100%);
+  width: min(1320px, 100%);
   margin-inline: auto;
-  padding: clamp(20px, 4vw, 58px);
+  padding: clamp(20px, 4vw, 54px);
 }
 
-.aml-nav, .aml-links {
+.aml-nav, .aml-footer {
   display: flex;
   align-items: center;
+  justify-content: space-between;
   flex-wrap: wrap;
-  gap: 14px 24px;
+  gap: 12px 24px;
 }
 
-.aml-nav { justify-content: space-between; }
 .aml-language {
   color: #c2c5cb;
   border: 1px solid var(--line);
   border-radius: 4px;
-  padding: .55rem .85rem;
+  padding: .5rem .8rem;
   font-size: .875rem;
 }
 
-.aml-heading { margin: clamp(38px, 6vw, 72px) 0 34px; }
-.aml-heading .eyebrow { margin-bottom: 14px; color: #ed9386; }
+.aml-heading { margin: clamp(28px, 5vw, 58px) 0 26px; }
 .aml-heading h1 {
   margin: 0;
-  max-width: 18ch;
-  font-size: clamp(2.35rem, 6vw, 5rem);
+  font-size: clamp(2.2rem, 5.4vw, 4.6rem);
   font-weight: 500;
   line-height: 1.04;
   letter-spacing: -.055em;
 }
 
-.aml-heading > p:last-child {
-  max-width: 64ch;
-  margin: 18px 0 0;
+.aml-heading p {
+  max-width: 70ch;
+  margin: 13px 0 0;
   color: #b6bac3;
-  line-height: 1.6;
+  line-height: 1.55;
 }
 
 .aml-workflow {
-  padding: clamp(16px, 3vw, 32px);
+  display: grid;
+  gap: 1px;
+  overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 12px;
-  background: linear-gradient(125deg, #171418, #111316 45%);
+  border-radius: 10px;
+  background: var(--line);
 }
 
-.aml-page h2 { margin: 0; font-size: clamp(1.25rem, 3vw, 1.55rem); font-weight: 600; }
-.aml-page h3 { margin: 0; font-size: 1rem; line-height: 1.3; }
-.aml-workflow-heading p { margin: 7px 0 0; color: #b6bac3; line-height: 1.55; }
+.aml-phase {
+  --phase-accent: #e6a094;
+  display: grid;
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  padding: 13px clamp(13px, 2vw, 23px);
+  background: #121417;
+}
 
-.aml-stages, .aml-outcomes, .aml-capabilities {
+.aml-phase:nth-child(2) { --phase-accent: #a2c8bb; }
+.aml-phase:nth-child(3) { --phase-accent: #e2bc86; }
+
+.aml-phase h2 {
+  margin: 0;
+  padding-left: 10px;
+  border-left: 2px solid var(--phase-accent);
+  color: var(--phase-accent);
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+
+.aml-stages {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 17px;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.aml-stages { margin: 23px 0 0; padding: 0; list-style-type: none; }
-.aml-stages li, .aml-outcomes details {
+.aml-stages li {
   position: relative;
-  padding: 15px;
+  padding: 11px 12px;
   border: 1px solid #3b3c43;
-  border-radius: 7px;
-  background: #121418;
+  border-radius: 6px;
+  background: #17191d;
 }
 
 .aml-stages li:not(:last-child)::after {
   content: "";
   position: absolute;
-  inset: 50% -14px auto auto;
-  width: 10px;
-  border-top: 1px solid #9c7e79;
+  top: calc(50% - 3px);
+  right: -13px;
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid var(--phase-accent);
+  border-right: 1px solid var(--phase-accent);
+  transform: rotate(45deg);
 }
 
-.aml-stages li.aml-review { border-color: #a9574c; background: #24191c; }
-.aml-stages p, .aml-outcomes p, .aml-capabilities p {
-  margin: 7px 0 0;
-  color: #b6bac3;
-  font-size: .9rem;
-  line-height: 1.55;
+.aml-stages h3 { margin: 0; font-size: .91rem; line-height: 1.25; }
+.aml-stages p { margin: 5px 0 0; color: #b9bdc5; font-size: .84rem; line-height: 1.35; }
+.aml-stages .aml-review { border-color: #896e55; background: #201c18; }
+.aml-footer { margin-top: 17px; color: #b9bdc5; font-size: .83rem; }
+:lang(zh-Hant) .aml-heading h1 { letter-spacing: -.035em; }
+
+@media (max-width: 980px) {
+  .aml-phase { grid-template-columns: minmax(0, 1fr); gap: 9px; }
 }
 
-.aml-decision {
-  position: relative;
-  margin-top: 27px;
-  padding-top: 18px;
-  border-top: 1px solid #6e5556;
+@media (max-width: 650px) {
+  .aml-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px 16px; }
+  .aml-stages li:nth-child(even)::after { display: none; }
 }
 
-.aml-decision::before {
-  content: "";
-  position: absolute;
-  width: 1px;
-  height: 28px;
-  top: -28px;
-  right: calc((100% - 51px) / 8);
-  background: #9c7e79;
-}
-
-.aml-outcomes { margin-top: 12px; align-items: start; }
-.aml-outcomes details { padding: 12px 14px; }
-.aml-outcomes summary { cursor: pointer; font-size: .93rem; line-height: 1.45; }
-.aml-outcomes summary::marker { color: #eda498; }
-.aml-outcomes summary:focus-visible { outline: 2px solid #eda498; outline-offset: 4px; }
-.aml-outcomes .aml-escalate { border-color: #a9574c; }
-
-.aml-record {
+.aml-views {
   display: flex;
-  align-items: baseline;
   flex-wrap: wrap;
-  gap: 5px 12px;
-  margin: 23px 0 0;
-  padding: 12px 14px;
-  border-left: 2px solid #e98779;
-  background: #f5ded309;
-  font-size: .89rem;
-  line-height: 1.45;
+  gap: 7px;
+  margin: 0 0 12px;
 }
 
-.aml-record span { color: #c2c5cb; }
-.aml-demo-scope { margin-top: 34px; }
-.aml-capabilities { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 16px; }
-.aml-capabilities > div { border-top: 1px solid var(--line); padding-top: 13px; }
-.aml-links { margin-top: 24px; }
-:lang(zh-Hant) .aml-heading h1 { max-width: none; letter-spacing: -.035em; }
-
-@media (max-width: 800px) {
-  .aml-stages { grid-template-columns: minmax(0, 1fr); gap: 13px; }
-  .aml-stages li:not(:last-child)::after {
-    inset: auto auto -13px 25px;
-    width: 0;
-    height: 12px;
-    border-top: 0;
-    border-left: 1px solid #9c7e79;
-  }
-  .aml-decision::before { right: auto; left: 25px; }
-  .aml-outcomes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.aml-views button, .aml-filters button {
+  padding: .48rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: #c2c5cb;
+  background: #121417;
+  font-size: .85rem;
 }
 
-@media (max-width: 530px) {
-  .aml-capabilities { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.aml-views button[aria-pressed="true"], .aml-filters button[aria-pressed="true"] {
+  border-color: #a9574c;
+  color: var(--ink);
+  background: #261a1c;
+}
+
+.aml-views[hidden], .aml-workflow[hidden], .aml-sources li::after,
+.aml-dashboard-toolbar[hidden], .aml-dashboard tr[hidden] { display: none; }
+
+.aml-dashboard {
+  display: block;
+  padding: clamp(14px, 2.5vw, 24px);
+  background: #121417;
+}
+
+.aml-dashboard h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.aml-dashboard header p {
+  margin: 6px 0 0;
+  color: #b9bdc5;
+  font-size: .9rem;
+}
+
+.aml-dashboard-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.aml-dashboard-metrics > div {
+  padding: 9px 12px;
+  border: 1px solid #3b3c43;
+  border-radius: 6px;
+  background: #17191d;
+}
+
+.aml-dashboard-metrics dt { color: #b9bdc5; font-size: .8rem; }
+.aml-dashboard-metrics dd { margin: 4px 0 0; font-size: 1.23rem; font-weight: 700; }
+
+.aml-dashboard-toolbar, .aml-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.aml-dashboard-toolbar { justify-content: space-between; margin-bottom: 9px; }
+#aml-case-count { margin: 0; color: #b9bdc5; font-size: .8rem; }
+.aml-table-wrap { overflow-x: auto; border: 1px solid #3b3c43; border-radius: 6px; }
+.aml-table-wrap:focus-visible { outline: 2px solid #e6a094; outline-offset: 3px; }
+.aml-dashboard table { width: 100%; min-width: 565px; border-collapse: collapse; }
+.aml-dashboard th, .aml-dashboard td { padding: 8px 11px; border-bottom: 1px solid #2c2e33; font-size: .82rem; text-align: left; }
+.aml-dashboard tbody tr:last-child > * { border-bottom: 0; }
+.aml-dashboard thead { color: #b9bdc5; background: #1d1f24; }
+.aml-dashboard tbody th { white-space: nowrap; }
+
+.aml-status {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 10px;
+  color: #e4c292;
+  background: #31281d;
+  white-space: nowrap;
+}
+
+.aml-dashboard [data-status="escalated"] .aml-status { color: #f0a79d; background: #362124; }
+.aml-dashboard [data-status="closed"] .aml-status { color: #a2c8bb; background: #1d2c29; }
+
+@media (max-width: 540px) {
+  .aml-dashboard-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
