@@ -185,3 +185,19 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
 @media (max-width: 540px) {
   .aml-case-steps { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media (max-width: 800px) {
+  html { scroll-padding-top: 112px }
+  .header { display:grid; grid-template-columns:1fr auto; height:auto; gap:0; padding:0 5vw }
+  .header-right { justify-self:end }
+  .header nav { grid-column:1 / -1; grid-row:2; display:flex; justify-content:space-between; gap:6px; border-top:1px solid var(--line) }
+  .header nav a[data-i18n], .header-right a, #language, .header .identity { display:inline-flex; align-items:center; min-height:44px }
+  .header nav a { font-size:.85rem }
+  .section { padding-inline:5vw }
+  .project-copy h3, .market-heading h3 { font-size:clamp(1.7rem,6vw,2.5rem); line-height:1.15; overflow-wrap:break-word }
+  .aml-case-steps { padding-left:0; gap:.75rem }
+  .aml-case-steps li { padding:1rem }
+  .aml-case-steps p { font-size:1rem; line-height:1.55 }
+  .project-links, .hero-actions { flex-wrap:wrap }
+  .market-content > *, .project-copy { min-width:0 }
+}
