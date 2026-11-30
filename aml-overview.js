@@ -6,7 +6,7 @@ const language = document.getElementById('aml-language');
 
 if (chinese) {
   document.documentElement.lang = 'zh-Hant';
-  document.title = 'L2 AML 調查系統 · Jacky Huang';
+  document.title = 'AML 調查及 STR 申報系統 · Jacky Huang';
 
   for (const element of document.querySelectorAll('[data-zh]')) {
     element.textContent = element.dataset.zh;
@@ -25,6 +25,10 @@ if (chinese) {
 
 function showView() {
   const requested = location.hash.slice(1);
+  if (requested === 'dashboard') {
+    location.replace('aml-dashboard.html' + location.search);
+    return;
+  }
   const active = views.some(button => button.dataset.view === requested) ? requested : 'system';
   for (const button of views) {
     const shown = button.dataset.view === active;
@@ -48,29 +52,3 @@ for (const button of views) {
 window.addEventListener('hashchange', showView);
 showView();
 document.querySelector('.aml-views').hidden = false;
-
-const caseRows = [...document.querySelectorAll('#dashboard tbody tr')];
-const caseFilters = [...document.querySelectorAll('[data-filter]')];
-const caseCount = document.getElementById('aml-case-count');
-
-function showCases(filter) {
-  let visible = 0;
-  for (const row of caseRows) {
-    row.hidden = filter !== 'all' && row.dataset.status !== filter;
-    if (!row.hidden) visible++;
-  }
-  for (const button of caseFilters) {
-    button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
-  }
-  caseCount.textContent = chinese ? `顯示 ${visible} 宗案件` : `${visible} ${visible === 1 ? 'case' : 'cases'} shown`;
-}
-
-for (const count of document.querySelectorAll('[data-count]')) {
-  const status = count.dataset.count;
-  count.textContent = caseRows.filter(row => status === 'all' || row.dataset.status === status).length;
-}
-for (const button of caseFilters) {
-  button.addEventListener('click', () => showCases(button.dataset.filter));
-}
-showCases('all');
-document.querySelector('.aml-dashboard-toolbar').hidden = false;

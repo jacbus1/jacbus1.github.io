@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a0c">
-  <meta name="description" content="A public portfolio demonstration of an L2 AML investigation system, workflow and synthetic case dashboard for crypto and fiat alerts.">
-  <title>L2 AML Investigation System · Jacky Huang</title>
+  <meta name="description" content="A public portfolio demonstration of an L2 AML investigation system and workflow for crypto and fiat alerts.">
+  <title>AML Investigation and STR Reporting System · Jacky Huang</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="aml-overview.css?v=l2-workflow">
-  <script src="aml-overview.js?v=l2-workflow" defer></script>
+  <link rel="stylesheet" href="aml-overview.css?v=investigation">
+  <script src="aml-overview.js?v=investigation" defer></script>
 </head>
 <body>
   <main class="aml-page">
@@ -19,14 +19,13 @@
     </nav>
 
     <header class="aml-heading">
-      <h1 data-zh="L2 AML 調查系統">L2 AML Investigation System</h1>
+      <h1 data-zh="AML 調查及 STR 申報系統">AML Investigation and STR Reporting System</h1>
       <p data-zh="由法幣與加密資產警報入案，到核實證據、人工覆核及記錄處置。">How fiat and crypto alerts move from intake to evidence review and an analyst decision.</p>
     </header>
 
     <nav class="aml-views" aria-label="Investigation views" data-zh-aria="調查示範分頁" hidden>
       <button type="button" data-view="system" aria-controls="system" aria-pressed="true" data-zh="調查系統">Investigation system</button>
       <button type="button" data-view="workflow" aria-controls="workflow" aria-pressed="false" data-zh="調查流程">Investigation workflow</button>
-      <button type="button" data-view="dashboard" aria-controls="dashboard" aria-pressed="false" data-zh="示範儀表板">Demo dashboard</button>
     </nav>
 
     <div id="system" class="aml-workflow" role="region" aria-label="Investigation system" data-zh-aria="調查系統">
@@ -164,85 +163,6 @@
         </ol>
       </section>
     </div>
-
-    <section id="dashboard" class="aml-workflow aml-dashboard" aria-labelledby="dashboard-title">
-      <header>
-        <h2 id="dashboard-title" data-zh="案件儀表板">Case dashboard</h2>
-        <p data-zh="以合成警報示範分流、覆核及個案處置。">Synthetic alerts illustrate triage, review and case disposition.</p>
-      </header>
-      <dl class="aml-dashboard-metrics">
-        <div><dt data-zh="示範案件">Demo cases</dt><dd data-count="all"></dd></div>
-        <div><dt data-zh="待覆核">Needs review</dt><dd data-count="review"></dd></div>
-        <div><dt data-zh="已升級">Escalated</dt><dd data-count="escalated"></dd></div>
-        <div><dt data-zh="已結案">Closed</dt><dd data-count="closed"></dd></div>
-      </dl>
-      <div class="aml-dashboard-toolbar" hidden>
-        <div class="aml-filters" role="group" aria-label="Filter cases by status" data-zh-aria="按狀態篩選案件">
-          <button type="button" data-filter="all" aria-pressed="true" data-zh="全部">All cases</button>
-          <button type="button" data-filter="review" aria-pressed="false" data-zh="待覆核">Needs review</button>
-          <button type="button" data-filter="escalated" aria-pressed="false" data-zh="已升級">Escalated</button>
-          <button type="button" data-filter="closed" aria-pressed="false" data-zh="已結案">Closed</button>
-        </div>
-        <p id="aml-case-count" role="status"></p>
-      </div>
-      <div class="aml-table-wrap" tabindex="0" role="region" aria-label="Synthetic case list" data-zh-aria="合成案件列表">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col" data-zh="案件">Case</th>
-              <th scope="col" data-zh="警報">Alert</th>
-              <th scope="col" data-zh="分流">Queue</th>
-              <th scope="col" data-zh="狀態">Status</th>
-              <th scope="col" data-zh="後續行動">Next step</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr data-status="review">
-              <th scope="row">AML-DEMO-01</th>
-              <td data-zh="資金快速流出">Rapid outbound flow</td>
-              <td>L2</td>
-              <td><span class="aml-status" data-zh="待覆核">Needs review</span></td>
-              <td data-zh="核對預期活動">Verify expected activity</td>
-            </tr>
-            <tr data-status="review">
-              <th scope="row">AML-DEMO-02</th>
-              <td data-zh="Interac 活動與預期不符">Interac activity mismatch</td>
-              <td>L1</td>
-              <td><span class="aml-status" data-zh="待覆核">Needs review</span></td>
-              <td data-zh="對賬並核對轉帳">Reconcile the transfers</td>
-            </tr>
-            <tr data-status="escalated">
-              <th scope="row">AML-DEMO-03</th>
-              <td data-zh="錢包間接敞口">Indirect wallet exposure</td>
-              <td>L2</td>
-              <td><span class="aml-status" data-zh="已升級">Escalated</span></td>
-              <td data-zh="交獲授權人員覆核">Authorized review</td>
-            </tr>
-            <tr data-status="closed">
-              <th scope="row">AML-DEMO-04</th>
-              <td data-zh="符合預期的結算">Expected settlement</td>
-              <td>L2</td>
-              <td><span class="aml-status" data-zh="已結案">Closed</span></td>
-              <td data-zh="已記錄結案理據">Closure rationale recorded</td>
-            </tr>
-            <tr data-status="review">
-              <th scope="row">AML-DEMO-05</th>
-              <td data-zh="關聯轉帳模式">Linked transfer pattern</td>
-              <td>L2</td>
-              <td><span class="aml-status" data-zh="待覆核">Needs review</span></td>
-              <td data-zh="核實關聯">Verify the connection</td>
-            </tr>
-            <tr data-status="closed">
-              <th scope="row">AML-DEMO-06</th>
-              <td data-zh="重複轉介">Duplicate referral</td>
-              <td>L1</td>
-              <td><span class="aml-status" data-zh="已結案">Closed</span></td>
-              <td data-zh="已連回原個案">Linked to the original case</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
 
     <footer class="aml-footer">
       <span data-zh="作品集示範 · 通用系統與流程">Portfolio demonstration · Illustrative systems and workflow</span>
