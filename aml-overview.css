@@ -165,3 +165,16 @@
   font-size: .86rem;
   line-height: 1.5;
 }
+
+@media (max-width: 540px) {
+  .aml-stages { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .aml-stages li::after { display: none; }
+  .aml-stages p { line-height: 1.5; overflow-wrap: break-word; }
+  .aml-views button, .aml-language { min-height: 44px; }
+}
+
+@media (min-width: 541px) and (max-width: 980px) {
+  .aml-stages { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .aml-stages li:nth-child(even)::after { display: none; }
+}
+.aml-stages :is(h3,p) { overflow-wrap: anywhere; }
