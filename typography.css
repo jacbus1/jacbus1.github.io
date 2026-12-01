@@ -22,3 +22,10 @@ body :is(.section,.page,.aml-page,.header,.show-header,.footer) { padding-inline
   .tags,.project-links {flex-wrap:wrap}
   main :is(h1,h2,h3,h4) {overflow-wrap:break-word}
 }
+
+@media (max-width: 650px) {
+  .show-header { display:grid; grid-template-columns:auto minmax(0,1fr); align-items:center; gap:0 12px; padding-block:4px; }
+  .show-header > div { grid-column:1 / -1; margin:0; border-top:1px solid var(--line); }
+  .show-header a { display:inline-flex; align-items:center; min-height:44px; }
+  .market-footer {flex-wrap:wrap}
+}
