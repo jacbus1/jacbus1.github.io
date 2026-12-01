@@ -1,0 +1,181 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <meta name="description" content="A public portfolio demonstration of an L2 AML investigation system and workflow for crypto and fiat alerts.">
+  <title>AML 調查及 STR 申報系統 · Jacky Huang</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/aml-overview.css?v=mobile-stages">
+  <script src="/aml-overview.js?v=locale-path" defer=""></script>
+<link rel="stylesheet" href="/typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/zh/aml-overview.html"></head>
+<body>
+  <main class="aml-page">
+    <nav class="aml-nav" aria-label="作品集" data-zh-aria="作品集">
+      <a class="text-link" id="aml-back" href="index.html#work" data-zh="← 返回作品集">← 返回作品集</a>
+
+    </nav>
+
+    <header class="aml-heading">
+      <h1 data-zh="AML 調查及 STR 申報系統">AML 調查及 STR 申報系統</h1>
+      <p data-zh="由法幣與加密資產警報入案，到核實證據、人工覆核及記錄處置。">由法幣與加密資產警報入案，到核實證據、人工覆核及記錄處置。</p>
+    </header>
+
+    <nav class="aml-views" aria-label="調查示範分頁" data-zh-aria="調查示範分頁">
+      <button type="button" data-view="system" aria-controls="system" aria-pressed="true" data-zh="調查系統">調查系統</button>
+      <button type="button" data-view="workflow" aria-controls="workflow" aria-pressed="false" data-zh="調查流程">調查流程</button>
+    </nav>
+
+    <div id="system" class="aml-workflow" role="region" aria-label="調查系統" data-zh-aria="調查系統">
+      <section class="aml-phase" aria-labelledby="systems-core">
+        <h2 id="systems-core" data-zh="個案處理">個案處理</h2>
+        <ol role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="警報入口">警報入口</h3>
+            <p data-zh="法幣及加密資產警報，以及公司的交易工單。">法幣及加密資產警報，以及公司的交易工單。</p>
+          </li>
+          <li>
+            <h3 data-zh="案件管理">案件管理</h3>
+            <p data-zh="分配個案、設定範圍並記錄證據連結。">分配個案、設定範圍並記錄證據連結。</p>
+          </li>
+          <li>
+            <h3 data-zh="調查與覆核">調查與覆核</h3>
+            <p data-zh="核對證據、撰寫理據並完成人工覆核。">核對證據、撰寫理據並完成人工覆核。</p>
+          </li>
+          <li class="aml-review">
+            <h3 data-zh="個案處置">個案處置</h3>
+            <p data-zh="記錄處置，或交由獲授權團隊覆核申報。">記錄處置，或交由獲授權團隊覆核申報。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="aml-phase aml-sources" aria-labelledby="systems-evidence">
+        <h2 id="systems-evidence" data-zh="證據來源">證據來源</h2>
+        <ul role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="KYC 平台">KYC 平台</h3>
+            <p data-zh="查閱客戶背景與預期活動。">查閱客戶背景與預期活動。</p>
+          </li>
+          <li>
+            <h3 data-zh="鏈上追蹤">鏈上追蹤</h3>
+            <p data-zh="使用 Chainalysis 或 TRM Labs 等工具追蹤資金流及敞口。">使用 Chainalysis 或 TRM Labs 等工具追蹤資金流及敞口。</p>
+          </li>
+          <li>
+            <h3 data-zh="篩查結果">篩查結果</h3>
+            <p data-zh="查閱 ComplyAdvantage 等篩查工具的結果。">查閱 ComplyAdvantage 等篩查工具的結果。</p>
+          </li>
+          <li>
+            <h3 data-zh="Interac">Interac</h3>
+            <p data-zh="核對 e-Transfer 活動及相關交易。">核對 e-Transfer 活動及相關交易。</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="aml-phase aml-sources" aria-labelledby="systems-knowledge">
+        <h2 id="systems-knowledge" data-zh="數據與知識">數據與知識</h2>
+        <ul role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="存取管理">存取管理</h3>
+            <p data-zh="單一登入、獲准存取及角色權限。">單一登入、獲准存取及角色權限。</p>
+          </li>
+          <li>
+            <h3 data-zh="資料倉庫">資料倉庫</h3>
+            <p data-zh="以 Snowflake 等平台整理獲准用於調查的資料。">以 Snowflake 等平台整理獲准用於調查的資料。</p>
+          </li>
+          <li>
+            <h3 data-zh="Enterprise AI Database">Enterprise AI Database</h3>
+            <p data-zh="查找獲准參考資料及調查指引。">查找獲准參考資料及調查指引。</p>
+          </li>
+          <li>
+            <h3 data-zh="程序與範本">程序與範本</h3>
+            <p data-zh="統一調查理據、覆核及交接紀錄。">統一調查理據、覆核及交接紀錄。</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div id="workflow" class="aml-workflow" role="region" aria-label="調查流程" data-zh-aria="調查流程" hidden="">
+      <section class="aml-phase" aria-labelledby="aml-intake">
+        <h2 id="aml-intake" data-zh="入案與範圍">入案與範圍</h2>
+        <ol role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="接案與分類">接案與分類</h3>
+            <p data-zh="確認警報或轉介、個案類別及負責人。">確認警報或轉介、個案類別及負責人。</p>
+          </li>
+          <li>
+            <h3 data-zh="查閱過往個案">查閱過往個案</h3>
+            <p data-zh="查看既有個案及 STR，辨別重複事項與新證據。">查看既有個案及 STR，辨別重複事項與新證據。</p>
+          </li>
+          <li>
+            <h3 data-zh="設定覆核期間">設定覆核期間</h3>
+            <p data-zh="記錄覆核日期範圍及延長原因。">記錄覆核日期範圍及延長原因。</p>
+          </li>
+          <li>
+            <h3 data-zh="查核背景與補證">查核背景與補證</h3>
+            <p data-zh="比對預期活動，列明待補資料及跟進安排。">比對預期活動，列明待補資料及跟進安排。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="aml-phase" aria-labelledby="aml-evidence">
+        <h2 id="aml-evidence" data-zh="證據核實">證據核實</h2>
+        <ol role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="關聯方">關聯方</h3>
+            <p data-zh="核實交易對手與關聯，區分已證實關係及推論。">核實交易對手與關聯，區分已證實關係及推論。</p>
+          </li>
+          <li>
+            <h3 data-zh="篩查覆核">篩查覆核</h3>
+            <p data-zh="覆核 ComplyAdvantage 等篩查結果，將未核實的命中轉交專責團隊。">覆核 ComplyAdvantage 等篩查結果，將未核實的命中轉交專責團隊。</p>
+          </li>
+          <li>
+            <h3 data-zh="追蹤資金流">追蹤資金流</h3>
+            <p data-zh="追蹤法幣及鏈上路徑，區分直接與間接敞口。">追蹤法幣及鏈上路徑，區分直接與間接敞口。</p>
+          </li>
+          <li>
+            <h3 data-zh="核對交易">核對交易</h3>
+            <p data-zh="核對金額、日期與方向，標記可能納入申報的交易。">核對金額、日期與方向，標記可能納入申報的交易。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="aml-phase" aria-labelledby="aml-decision">
+        <h2 id="aml-decision" data-zh="處置與交接">處置與交接</h2>
+        <ol role="list" class="aml-stages">
+          <li>
+            <h3 data-zh="建議處置">建議處置</h3>
+            <p data-zh="排除警報、補證、持續監察或升級。">排除警報、補證、持續監察或升級。</p>
+          </li>
+          <li>
+            <h3 data-zh="撰寫調查理據">撰寫調查理據</h3>
+            <p data-zh="將相關 AML 指標與已核實事實及佐證連結。">將相關 AML 指標與已核實事實及佐證連結。</p>
+          </li>
+          <li class="aml-review">
+            <h3 data-zh="人工品質覆核">人工品質覆核</h3>
+            <p data-zh="核對證據、範圍及理據，完成覆核後再升級。">核對證據、範圍及理據，完成覆核後再升級。</p>
+          </li>
+          <li class="aml-review">
+            <h3 data-zh="記錄或升級">記錄或升級</h3>
+            <p data-zh="記錄已批准處置。升級案件由獲授權團隊決定是否申報。">記錄已批准處置。升級案件由獲授權團隊決定是否申報。</p>
+          </li>
+        </ol>
+      </section>
+    </div>
+
+    <section id="dashboard-overview" class="aml-capture" aria-labelledby="aml-capture-heading">
+      <h2 id="aml-capture-heading" data-zh="AML 儀表板總覽截圖">AML 儀表板總覽截圖</h2>
+      <figure>
+        <a href="/assets/aml-dashboard-overview-expanded.jpg">
+          <img src="/assets/aml-dashboard-overview-expanded.jpg" width="1010" height="1219" loading="lazy" alt="開啟完整截圖，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈" data-zh-alt="開啟完整截圖，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈">
+        </a>
+        <figcaption data-zh="擷取自運作中的示範儀表板，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈。">擷取自運作中的示範儀表板，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈。</figcaption>
+      </figure>
+    </section>
+
+    <footer class="aml-footer">
+      <span data-zh="作品集示範 · 通用系統與流程">作品集示範 · 通用系統與流程</span>
+    </footer>
+  </main>
+
+
+</body></html>

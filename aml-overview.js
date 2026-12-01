@@ -1,8 +1,8 @@
 'use strict';
 
-const chinese = new URLSearchParams(location.search).get('lang') === 'zh';
+const chinese = document.documentElement.lang==='zh-Hant';
 const views = [...document.querySelectorAll('[data-view]')];
-const language = document.getElementById('aml-language');
+
 
 if (chinese) {
   document.documentElement.lang = 'zh-Hant';
@@ -18,12 +18,12 @@ if (chinese) {
     image.alt = image.dataset.zhAlt;
   }
 
-  language.textContent = 'English';
-  language.lang = 'en';
-  language.hreflang = 'en';
-  language.setAttribute('aria-label', 'English');
 
-  document.getElementById('aml-back').href = 'index.html?lang=zh#work';
+
+
+
+
+
 }
 
 function showView() {
@@ -42,7 +42,7 @@ function showView() {
   const destination = new URL(location.href);
   if (chinese) destination.searchParams.delete('lang');
   else destination.searchParams.set('lang', 'zh');
-  language.href = destination.pathname + destination.search + destination.hash;
+
 }
 
 for (const button of views) {

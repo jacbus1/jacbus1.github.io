@@ -1,7 +1,7 @@
 'use strict';
 
-const chinese = new URLSearchParams(location.search).get('lang') === 'zh';
-const language = document.getElementById('aml-language');
+const chinese = document.documentElement.lang==='zh-Hant';
+
 
 if (chinese) {
   document.documentElement.lang = 'zh-Hant';
@@ -14,13 +14,13 @@ if (chinese) {
     element.setAttribute('aria-label', element.dataset.zhAria);
   }
 
-  language.href = 'aml-dashboard.html';
-  language.textContent = 'English';
-  language.lang = 'en';
-  language.hreflang = 'en';
-  language.setAttribute('aria-label', 'English');
 
-  document.getElementById('aml-back').href = './?lang=zh#work';
+
+
+
+
+
+
 }
 
 const caseRows = [...document.querySelectorAll('#dashboard tbody tr')];
