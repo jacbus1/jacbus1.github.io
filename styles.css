@@ -213,4 +213,5 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
 .metric-triage { --metric-accent:#799dc4; --metric-bg:#131b25; }
 .metric-research { --metric-accent:#a392bf; --metric-bg:#1c1822; }
 .metric-quality { --metric-accent:#c3a16d; --metric-bg:#211c16; }
-.metric-screening { --metric-accent:#78a794; --metric-bg:#141e1b; }
+.metric-screening { --metric-accent:#417562; --metric-bg:#fff; --ink:#193d32; color:#192a25; }
+.aml-public-metrics .metric-screening span { color:#44544e; }
