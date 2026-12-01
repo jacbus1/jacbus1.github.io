@@ -201,3 +201,11 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   .project-links, .hero-actions { flex-wrap:wrap }
   .market-content > *, .project-copy { min-width:0 }
 }
+
+.aml-public-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:20px 0; }
+.aml-public-metrics > div { padding:14px; border:1px solid var(--line); border-top:2px solid #788c83; border-radius:6px; background:var(--panel); }
+.aml-public-metrics strong,.aml-public-metrics b,.aml-public-metrics span { display:block; }
+.aml-public-metrics strong { font-size:1.35rem; color:var(--ink); }
+.aml-public-metrics b { margin:.35rem 0; }
+.aml-public-metrics span { color:#b8bbc3; }
+@media(max-width:560px) { .aml-public-metrics { grid-template-columns:1fr; } }
