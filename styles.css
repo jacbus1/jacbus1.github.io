@@ -240,3 +240,17 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   .aml-public-metrics > div { padding:16px 18px; line-height:1.6; }
   .portfolio-home .project-copy h3 { letter-spacing:-.02em; line-height:1.3; }
 }
+
+.aml-mobile-visual { display:none; }
+@media(max-width:700px) {
+  .aml-desktop-visual { display:none; }
+  .aml-mobile-visual { display:block; padding:16px; text-align:left; background:#202f40; color:#f2f5fa; }
+  .aml-mobile-visual dl { display:grid; gap:12px; margin:0; }
+  .aml-mobile-visual dl > div { border-left:3px solid #8cbfae; background:#2b3e51; border-radius:4px; padding:10px 14px; }
+  .aml-mobile-visual dt { font-weight:700; }
+  .aml-mobile-visual dd { margin:3px 0 0; color:#e1e8ef; line-height:1.6; }
+  .aml-mobile-visual summary { cursor:pointer; padding:12px 0; line-height:1.5; text-decoration:underline; text-underline-offset:.2em; }
+  .aml-pan { overflow:auto; max-height:65vh; border-radius:4px; }
+  .aml-mobile-visual .aml-pan img { display:block; width:1450px; min-width:1450px; max-width:none; height:auto; max-height:none; object-fit:initial; }
+  .aml-system-showcase .image-caption { display:grid; gap:12px; line-height:1.6; }
+}

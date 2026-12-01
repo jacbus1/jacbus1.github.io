@@ -7,7 +7,7 @@
   <meta name="description" content="A public portfolio demonstration of an L2 AML investigation system and workflow for crypto and fiat alerts.">
   <title>AML Investigation and STR Reporting System · Jacky Huang</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=aml-mobile-read">
   <link rel="stylesheet" href="aml-overview.css?v=mobile-stages">
   <script src="aml-overview.js?v=locale-path" defer></script>
 <link rel="stylesheet" href="typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/aml-overview.html"></head>
@@ -167,11 +167,13 @@
     <section id="dashboard-overview" class="aml-capture" aria-labelledby="aml-capture-heading">
       <h2 id="aml-capture-heading" data-zh="AML 儀表板總覽截圖">AML Dashboard Overview</h2>
       <figure>
-        <a href="assets/aml-dashboard-overview-expanded.jpg">
+        <div class="aml-desktop-visual"><a href="assets/aml-dashboard-overview-expanded.jpg">
           <img src="assets/aml-dashboard-overview-expanded.jpg" width="1010" height="1219" loading="lazy"
             alt="Open full-size Overview screenshot showing 50,000 synthetic alerts, L1 and L2 queues, and severity breakdowns"
             data-zh-alt="開啟完整截圖，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈">
-        </a>
+        </a></div><div class="aml-mobile-visual"><dl><div><dt>50,000</dt><dd>Synthetic alerts in view</dd></div><div><dt>32,669</dt><dd>L1 triage queue</dd></div><div><dt>17,331</dt><dd>L2 investigation queue</dd></div><div><dt>18,973</dt><dd>Severe-band alerts</dd></div></dl><details><summary>Enlarge dashboard and scroll to explore</summary><div class="aml-pan" tabindex="0" role="region" aria-label="Enlarge dashboard and scroll to explore"><img src="assets/aml-dashboard-overview-expanded.jpg" width="1010" height="1219" loading="lazy"
+            alt="Open full-size Overview screenshot showing 50,000 synthetic alerts, L1 and L2 queues, and severity breakdowns"
+            data-zh-alt="開啟完整截圖，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈"></div></details></div>
         <figcaption data-zh="擷取自運作中的示範儀表板，顯示 50,000 筆合成警報、L1／L2 隊列及嚴重程度分佈。">Captured from the running demo. The Overview shows 50,000 synthetic alerts, L1 and L2 queues, and severity breakdowns.</figcaption>
       </figure>
     </section>
