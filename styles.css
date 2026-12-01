@@ -202,16 +202,41 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   .market-content > *, .project-copy { min-width:0 }
 }
 
-.aml-public-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:20px 0; }
-.aml-public-metrics > div { padding:14px; border:1px solid var(--line); border-top:2px solid var(--metric-accent); border-radius:6px; background:var(--metric-bg); }
-.aml-public-metrics strong,.aml-public-metrics b,.aml-public-metrics span { display:block; }
-.aml-public-metrics strong { font-size:1.35rem; color:var(--ink); }
-.aml-public-metrics b { margin:.35rem 0; }
-.aml-public-metrics span { color:#b8bbc3; }
-@media(max-width:560px) { .aml-public-metrics { grid-template-columns:1fr; } }
+/* Homepage surfaces and AML research metrics */
+.portfolio-home {
+  --bg:#304052;
+  --panel:#253445;
+  --muted:#c8d0da;
+  --line:#59697b;
+  background:var(--bg);
+}
+.portfolio-home .header { background:#293849f5; }
+.portfolio-home .contact { background:#344354; }
+.portfolio-home .project-copy > p { color:#e0e6ed; }
 
-.metric-triage { --metric-accent:#799dc4; --metric-bg:#131b25; }
-.metric-research { --metric-accent:#a392bf; --metric-bg:#1c1822; }
-.metric-quality { --metric-accent:#c3a16d; --metric-bg:#211c16; }
-.metric-screening { --metric-accent:#417562; --metric-bg:#fff; --ink:#193d32; color:#192a25; }
-.aml-public-metrics .metric-screening span { color:#44544e; }
+.aml-public-metrics { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:22px 0; }
+.aml-public-metrics > div {
+  padding:18px;
+  border:1px solid var(--metric-accent);
+  border-top-width:4px;
+  border-radius:8px;
+  background:var(--metric-bg);
+  color:var(--metric-ink);
+  line-height:1.55;
+}
+.aml-public-metrics :is(strong,b,span) { display:block; }
+.portfolio-home .aml-public-metrics strong {
+  font-size:var(--type-section) !important;
+  font-variant-numeric:tabular-nums;
+  line-height:1.25;
+}
+.aml-public-metrics b { margin:.4rem 0 .25rem; }
+.metric-triage { --metric-bg:#b7d8ee; --metric-ink:#102e43; --metric-accent:#558db0; }
+.metric-research { --metric-bg:#d6c6e9; --metric-ink:#352344; --metric-accent:#9375ac; }
+.metric-quality { --metric-bg:#f1d299; --metric-ink:#432e13; --metric-accent:#ae8240; }
+.metric-screening { --metric-bg:#afd9cb; --metric-ink:#153b32; --metric-accent:#548d7b; }
+@media(max-width:600px) {
+  .aml-public-metrics { grid-template-columns:1fr; gap:12px; }
+  .aml-public-metrics > div { padding:16px 18px; line-height:1.6; }
+  .portfolio-home .project-copy h3 { letter-spacing:-.02em; line-height:1.3; }
+}
