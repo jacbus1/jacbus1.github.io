@@ -30,7 +30,7 @@ Object.assign(zh, {
   amlCaseOwnership: '我制定警報分流、證據核實及人工品質覆核步驟，並在儀表板製作原型。下方的 50,000 筆警報為合成測試規模。',
   amlCaseSource: 'FINTRAC 貨幣服務企業指標指引',
 });
-Object.assign(zh,{independentLabel:'獨立項目',independentTitle:'市場研究與投資組合風險'});
+Object.assign(zh,{independentLabel:'獨立項目',independentTitle:'股票市場研究'});
 zh.workTitle='反洗錢調查項目';
 Object.assign(zh,{"marketIntro": "這個研究工作區把交易時段摘要與一小時、四小時及日線圖並列，讓讀者判斷短線走勢是否獲較長時段的數據支持。", "riskProjectCopy": "我以歷史數據比較三種美股、美國國債與黃金配置方法：固定權重、按預期短缺調整風險，以及配置固定比例現金。回測呈現各方案的最大回撤與年化回報。", "marketDashboardCaption": "這是 2026 年 11 月 27 日交易時段的市場摘要，畫面持倉為示例。"});
 const english={};document.querySelectorAll('[data-i18n]').forEach(e=>english[e.dataset.i18n]=e.innerHTML);

@@ -111,14 +111,6 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   width: 100%;
   height: auto;
 }
-#portfolio-risk { margin-top: 3.5rem; }
-#portfolio-risk > h3 {
-  margin: 0 0 1.25rem;
-  font-size: clamp(1.6rem, 3vw, 2.65rem);
-  font-weight: 500;
-  line-height: 1.15;
-  letter-spacing: -.04em;
-}
 .market-version .market-content { align-items: start; }
 
 .featured-project { margin-bottom: clamp(56px, 8vw, 110px); }
