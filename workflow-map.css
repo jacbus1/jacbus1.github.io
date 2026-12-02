@@ -33,3 +33,10 @@
   .portfolio-home #work .aml-actions a { flex-direction:row; padding-inline:1rem; }
 }
 .map-lane li { overflow-wrap:anywhere; }
+
+.portfolio-home #work .featured-project { grid-template-columns: minmax(0, 1fr); }
+#work .featured-project > .project-copy { display: block; }
+#work .project-copy .aml-public-metrics { margin-top: 1rem; }
+@media (min-width: 821px) {
+  #work .aml-public-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

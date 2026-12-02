@@ -28,10 +28,6 @@ if (chinese) {
 
 function showView() {
   const requested = location.hash.slice(1);
-  if (requested === 'dashboard') {
-    location.replace('aml-dashboard.html' + location.search);
-    return;
-  }
   const active = views.some(button => button.dataset.view === requested) ? requested : 'system';
   for (const button of views) {
     const shown = button.dataset.view === active;
