@@ -41,3 +41,6 @@ function openPrivacy(){$('#case-content').innerHTML=language==='en'?'<h2>Privacy
 document.addEventListener('click',e=>{const button=e.target.closest('button');if(!button)return;if(button.dataset.case==='privacy')openPrivacy();if(button.dataset.skill){skill=button.dataset.skill;renderSkill()}if(button.id==='close-dialog')$('#case-dialog').close();});
 $('#case-dialog').addEventListener('click',e=>{if(e.target===$('#case-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
 setLanguage();
+
+// Keep existing bookmarks working after moving the case study to its own page.
+if (location.hash === '#aml-case-study') location.replace('aml-case-study.html');

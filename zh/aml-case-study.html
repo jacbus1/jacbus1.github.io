@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法幣及加密資產 AML 個案研究 · Jacky Huang</title><link rel="icon" href="/assets/favicon.svg">
+<link rel="canonical" href="https://jacbus1.github.io/zh/aml-case-study.html"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-case-study.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-case-study.html">
+<link rel="stylesheet" href="/styles.css?v=case-pages"><link rel="stylesheet" href="/typography.css"></head>
+<body><main class="case-page"><nav class="case-nav" aria-label="個案導覽"><a href="./#work">← 返回作品集</a><a href="aml-dashboard.html"><svg class="page-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>示範儀表板</a></nav>
+<article id="aml-case-study" class="aml-case-study" aria-labelledby="aml-case-heading">
+  <header>
+    <p class="eyebrow">合成用例</p>
+    <h1 id="aml-case-heading">法幣／加密資產 AML 個案分流與調查</h1>
+    <p class="aml-case-result">這個模擬個案展示分析員如何判斷異常活動是否需要上報，並綜合客戶盡職審查、法幣支付紀錄及鏈上證據。</p>
+  </header>
+  <ol class="aml-case-steps">
+    <li>
+      <h2>界定調查範圍</h2>
+      <p>找出觸發警報的活動，核對客戶的預期交易模式及過往個案，界定需調查的帳戶、日期及交易對手。</p>
+    </li>
+    <li>
+      <h2>重建資金流向</h2>
+      <p>按時間整理存款、轉帳及提款。在 AML-DEMO-03 中，收到的 24,000 加元裏，有 21,600 加元在最後一筆存款後 52 分鐘內轉至加密資產交易所。</p>
+    </li>
+    <li>
+      <h2>綜合評估證據</h2>
+      <p>把支付模式與客戶背景比對，考慮合理解釋。涉及加密資產轉帳時，再區分直接與間接敞口。本例的提款錢包與已標記地址群相隔兩跳，錢包擁有人仍未獲核實。</p>
+    </li>
+    <li>
+      <h2>記錄決定並覆核</h2>
+      <p>記錄證據、待解問題，以及結案、持續監察、索取資料或上報的理由。本例先由質量覆核人員核對交易紀錄及客戶背景差異，再交由獲授權人員評估是否提交可疑交易報告（STR）。</p>
+    </li>
+  </ol>
+  <p class="aml-case-scope">我設計了警報分流、證據覆核及人工品質覆核步驟，並在示範儀表板中實作。</p>
+  <div class="aml-case-links">
+    <a class="text-link" href="https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/indicators-indicateurs/msb_mltf-eng">FINTRAC 貨幣服務企業指標指引</a>
+  </div>
+</article>
+</main></body></html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiat and Crypto AML Case Study · Jacky Huang</title><link rel="icon" href="/assets/favicon.svg">
+<link rel="canonical" href="https://jacbus1.github.io/aml-case-study.html"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-case-study.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-case-study.html">
+<link rel="stylesheet" href="/styles.css?v=case-pages"><link rel="stylesheet" href="/typography.css"></head>
+<body><main class="case-page"><nav class="case-nav" aria-label="Case navigation"><a href="./#work">← Portfolio</a><a href="aml-dashboard.html"><svg class="page-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Demo dashboard</a></nav>
+<article id="aml-case-study" class="aml-case-study" aria-labelledby="aml-case-heading">
+  <header>
+    <p class="eyebrow">Synthetic use case</p>
+    <h1 id="aml-case-heading">Fiat/Crypto AML Case Triage and Investigations</h1>
+    <p class="aml-case-result">This synthetic case shows how an analyst decides whether unusual activity warrants escalation. The review connects customer due diligence, fiat payment records and blockchain evidence.</p>
+  </header>
+  <ol class="aml-case-steps">
+    <li>
+      <h2>Scope the alert</h2>
+      <p>Identify the activity that triggered the alert. Review the customer’s expected activity and prior cases to decide which accounts, dates and counterparties to examine.</p>
+    </li>
+    <li>
+      <h2>Reconstruct the flow of funds</h2>
+      <p>Build a timeline from deposits, transfers and withdrawals. In AML-DEMO-03, CAD 21,600 of CAD 24,000 received moved to a crypto exchange within 52 minutes of the final deposit.</p>
+    </li>
+    <li>
+      <h2>Weigh the evidence</h2>
+      <p>Compare the payment pattern with the customer profile and consider plausible explanations. For crypto transfers, distinguish direct from indirect exposure. Here, a tagged cluster was two hops away and wallet ownership remained unverified.</p>
+    </li>
+    <li>
+      <h2>Document the decision and review it</h2>
+      <p>Record the evidence, remaining questions and reason to close, monitor, request information or escalate. In this example, QC checked the records and profile mismatch before an authorized reviewer considered whether to file a suspicious transaction report (STR).</p>
+    </li>
+  </ol>
+  <p class="aml-case-scope">I designed the triage, evidence review and quality-control steps and prototyped them in the demo dashboard.</p>
+  <div class="aml-case-links">
+    <a class="text-link" href="https://fintrac-canafe.canada.ca/guidance-directives/transaction-operation/indicators-indicateurs/msb_mltf-eng">FINTRAC MSB indicator guidance</a>
+  </div>
+</article>
+</main></body></html>
