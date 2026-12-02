@@ -1,0 +1,33 @@
+/* Readable foregrounds on the portfolio's slate background. */
+.portfolio-home {
+  --accent: #ff9e91;
+}
+.portfolio-home .button.primary {
+  background: #b73527;
+  border-color: #b73527;
+  color: #fff;
+}
+.portfolio-home .button.primary:hover {
+  background: #96291e;
+  border-color: #96291e;
+}
+.portfolio-home :is(.footer, .source-note, .market-footer, .market-details .stack,
+  .about-copy > p, .principles p, .experience-date, .experience-tag,
+  .toolkit-intro > p:last-child, .section-note, .market-heading > p,
+  .market-heading h3 span, .market-tabs button) {
+  color: #d0d9e3;
+}
+.portfolio-home .experience-list .company { color: #ffd0c0; }
+.portfolio-home .contact p { color: #e2e7ed; }
+.portfolio-home .tags span { color: #e1e8ef; border-color: #8190a2; }
+
+/* The portfolio-risk pages share the primary action treatment. */
+body .button.primary {
+  background: #b73527;
+  border-color: #b73527;
+  color: #fff;
+}
+body .button.primary:hover {
+  background: #96291e;
+  border-color: #96291e;
+}

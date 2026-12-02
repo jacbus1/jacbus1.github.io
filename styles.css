@@ -254,3 +254,21 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   .aml-mobile-visual .aml-pan img { display:block; width:1450px; min-width:1450px; max-width:none; height:auto; max-height:none; object-fit:initial; }
   .aml-system-showcase .image-caption { display:grid; gap:12px; line-height:1.6; }
 }
+
+.portfolio-home .featured-project { align-items:start; row-gap:24px; }
+.aml-actions { grid-column:1 / -1; border-block:1px solid var(--line); padding:12px 0; }
+.aml-actions .aml-linkedin { margin-inline-start:auto; }
+.aml-actions a, .profile-link { display:inline-flex; align-items:center; min-height:44px; }
+.profile-summary { grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:clamp(24px,6vw,80px); align-items:start; }
+.profile-summary h2, .profile-summary .profile-credentials { margin:0; }
+.profile-summary p { color:#e0e6ed; line-height:1.65; max-width:65ch; }
+.profile-summary .profile-credentials { padding:0 0 10px; border-top:0; }
+.profile-link { margin-top:8px; }
+.portfolio-home .market-heading { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:24px; }
+.portfolio-home .market-heading > p { max-width:55ch; }
+@media(max-width:800px) {
+  .profile-summary, .portfolio-home .market-heading { grid-template-columns:1fr; gap:18px; }
+  .aml-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .aml-actions a { justify-content:center; text-align:center; }
+  .aml-actions .aml-linkedin { margin:0; }
+}
