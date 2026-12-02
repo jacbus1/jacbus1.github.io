@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles.css?v=direct-preview">
   <link rel="stylesheet" href="aml-overview.css?v=mobile-stages">
   <script src="aml-overview.js?v=locale-path" defer></script>
-<link rel="stylesheet" href="typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/aml-overview.html"></head>
+<link rel="stylesheet" href="typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/aml-overview.html"><link rel="stylesheet" href="/workflow-map.css"></head>
 <body>
   <main class="aml-page">
     <nav class="aml-nav" aria-label="Portfolio" data-zh-aria="作品集">
@@ -28,74 +28,7 @@
       <button type="button" data-view="workflow" aria-controls="workflow" aria-pressed="false" data-zh="調查流程">Investigation workflow</button>
     </nav>
 
-    <div id="system" class="aml-workflow" role="region" aria-label="Investigation system" data-zh-aria="調查系統">
-      <section class="aml-phase" aria-labelledby="systems-core">
-        <h2 id="systems-core" data-zh="個案處理">Case handling</h2>
-        <ol role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="警報入口">Alert intake</h3>
-            <p data-zh="法幣及加密資產警報，以及公司的交易工單。">Fiat and crypto alerts and the Company’s Transaction Tickets.</p>
-          </li>
-          <li>
-            <h3 data-zh="案件管理">Case management</h3>
-            <p data-zh="分配個案、設定範圍並記錄證據連結。">Assign the case, set scope and link evidence.</p>
-          </li>
-          <li>
-            <h3 data-zh="調查與覆核">Investigation &amp; review</h3>
-            <p data-zh="核對證據、撰寫理據並完成人工覆核。">Verify evidence, draft rationale and complete human QC.</p>
-          </li>
-          <li class="aml-review">
-            <h3 data-zh="個案處置">Case outcome</h3>
-            <p data-zh="記錄處置，或交由獲授權團隊覆核申報。">Record the decision or escalate for authorized filing review.</p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="aml-phase aml-sources" aria-labelledby="systems-evidence">
-        <h2 id="systems-evidence" data-zh="證據來源">Evidence sources</h2>
-        <ul role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="KYC 平台">KYC platform</h3>
-            <p data-zh="查閱客戶背景與預期活動。">Client profile and expected activity.</p>
-          </li>
-          <li>
-            <h3 data-zh="鏈上追蹤">Blockchain tracing</h3>
-            <p data-zh="使用 Chainalysis 或 TRM Labs 等工具追蹤資金流及敞口。">Fund flows and exposure using tools such as Chainalysis or TRM Labs.</p>
-          </li>
-          <li>
-            <h3 data-zh="篩查結果">Screening results</h3>
-            <p data-zh="查閱 ComplyAdvantage 等篩查工具的結果。">Results from tools such as ComplyAdvantage.</p>
-          </li>
-          <li>
-            <h3 data-zh="Interac">Interac</h3>
-            <p data-zh="核對 e-Transfer 活動及相關交易。">Review e-Transfer activity and related transactions.</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="aml-phase aml-sources" aria-labelledby="systems-knowledge">
-        <h2 id="systems-knowledge" data-zh="數據與知識">Data &amp; knowledge</h2>
-        <ul role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="存取管理">Access controls</h3>
-            <p data-zh="單一登入、獲准存取及角色權限。">Single sign-on, approved access and role-based permissions.</p>
-          </li>
-          <li>
-            <h3 data-zh="資料倉庫">Data warehouse</h3>
-            <p data-zh="以 Snowflake 等平台整理獲准用於調查的資料。">Approved investigation data in a warehouse such as Snowflake.</p>
-          </li>
-          <li>
-            <h3 data-zh="Enterprise AI Database">Enterprise AI Database</h3>
-            <p data-zh="查找獲准參考資料及調查指引。">Find approved reference material and investigation guidance.</p>
-          </li>
-          <li>
-            <h3 data-zh="程序與範本">SOPs &amp; templates</h3>
-            <p data-zh="統一調查理據、覆核及交接紀錄。">Standardize investigation narratives, quality checks and handoff.</p>
-          </li>
-        </ul>
-      </section>
-    </div>
-
+    <div id="system" role="region" aria-label="Investigation system"><div class="workflow-map"><section class="map-lane"><h4>Investigation</h4><ol><li><strong>Alert intake</strong><span>Assign a case owner.</span></li><li><strong>Case history</strong><span>Check prior reports and set the review period.</span></li><li><strong>Evidence review</strong><span>Reconcile payments and trace counterparties.</span></li><li><strong>Human decision</strong><span>Approve closure, escalation or STR filing.</span></li></ol></section><section class="map-lane"><h4>Evidence sources</h4><ol><li><strong>KYC system</strong><span>Customer profile and expected activity.</span></li><li><strong>Payment records</strong><span>Transfers, amounts and direction.</span></li><li><strong>Blockchain tracing</strong><span>Wallet links and exposure paths.</span></li><li><strong>Screening system</strong><span>Sanctions, adverse media and potential matches.</span></li></ol></section><section class="map-lane"><h4>Review controls</h4><ol><li><strong>Access controls</strong><span>Restrict access to client data.</span></li><li><strong>Data warehouse</strong><span>Reconcile against approved records.</span></li><li><strong>Case guidance</strong><span>Apply approved procedures and templates.</span></li><li><strong>Quality review</strong><span>Check the rationale and retain sign-off.</span></li></ol></section></div></div>
     <div id="workflow" class="aml-workflow" role="region" aria-label="Investigation workflow" data-zh-aria="調查流程">
       <section class="aml-phase" aria-labelledby="aml-intake">
         <h2 id="aml-intake" data-zh="入案與範圍">Intake &amp; scope</h2>
@@ -128,7 +61,7 @@
           </li>
           <li>
             <h3 data-zh="篩查覆核">Screening review</h3>
-            <p data-zh="覆核 ComplyAdvantage 等篩查結果，將未核實的命中轉交專責團隊。">Review results from tools such as ComplyAdvantage and refer unresolved hits.</p>
+            <p data-zh="覆核篩查結果，將未能核實的匹配交由專責團隊跟進。">Review screening matches and refer unresolved hits.</p>
           </li>
           <li>
             <h3 data-zh="追蹤資金流">Fund-flow tracing</h3>

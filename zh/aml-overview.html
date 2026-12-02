@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="/styles.css?v=direct-preview">
   <link rel="stylesheet" href="/aml-overview.css?v=mobile-stages">
   <script src="/aml-overview.js?v=locale-path" defer=""></script>
-<link rel="stylesheet" href="/typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/zh/aml-overview.html"></head>
+<link rel="stylesheet" href="/typography.css"><link rel="alternate" hreflang="en" href="https://jacbus1.github.io/aml-overview.html"><link rel="alternate" hreflang="zh-Hant" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="canonical" href="https://jacbus1.github.io/zh/aml-overview.html"><link rel="stylesheet" href="/workflow-map.css"></head>
 <body>
   <main class="aml-page">
     <nav class="aml-nav" aria-label="作品集" data-zh-aria="作品集">
@@ -26,74 +26,7 @@
       <button type="button" data-view="workflow" aria-controls="workflow" aria-pressed="false" data-zh="調查流程">調查流程</button>
     </nav>
 
-    <div id="system" class="aml-workflow" role="region" aria-label="調查系統" data-zh-aria="調查系統">
-      <section class="aml-phase" aria-labelledby="systems-core">
-        <h2 id="systems-core" data-zh="個案處理">個案處理</h2>
-        <ol role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="警報入口">警報入口</h3>
-            <p data-zh="法幣及加密資產警報，以及公司的交易工單。">法幣及加密資產警報，以及公司的交易工單。</p>
-          </li>
-          <li>
-            <h3 data-zh="案件管理">案件管理</h3>
-            <p data-zh="分配個案、設定範圍並記錄證據連結。">分配個案、設定範圍並記錄證據連結。</p>
-          </li>
-          <li>
-            <h3 data-zh="調查與覆核">調查與覆核</h3>
-            <p data-zh="核對證據、撰寫理據並完成人工覆核。">核對證據、撰寫理據並完成人工覆核。</p>
-          </li>
-          <li class="aml-review">
-            <h3 data-zh="個案處置">個案處置</h3>
-            <p data-zh="記錄處置，或交由獲授權團隊覆核申報。">記錄處置，或交由獲授權團隊覆核申報。</p>
-          </li>
-        </ol>
-      </section>
-
-      <section class="aml-phase aml-sources" aria-labelledby="systems-evidence">
-        <h2 id="systems-evidence" data-zh="證據來源">證據來源</h2>
-        <ul role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="KYC 平台">KYC 平台</h3>
-            <p data-zh="查閱客戶背景與預期活動。">查閱客戶背景與預期活動。</p>
-          </li>
-          <li>
-            <h3 data-zh="鏈上追蹤">鏈上追蹤</h3>
-            <p data-zh="使用 Chainalysis 或 TRM Labs 等工具追蹤資金流及敞口。">使用 Chainalysis 或 TRM Labs 等工具追蹤資金流及敞口。</p>
-          </li>
-          <li>
-            <h3 data-zh="篩查結果">篩查結果</h3>
-            <p data-zh="查閱 ComplyAdvantage 等篩查工具的結果。">查閱 ComplyAdvantage 等篩查工具的結果。</p>
-          </li>
-          <li>
-            <h3 data-zh="Interac">Interac</h3>
-            <p data-zh="核對 e-Transfer 活動及相關交易。">核對 e-Transfer 活動及相關交易。</p>
-          </li>
-        </ul>
-      </section>
-
-      <section class="aml-phase aml-sources" aria-labelledby="systems-knowledge">
-        <h2 id="systems-knowledge" data-zh="數據與知識">數據與知識</h2>
-        <ul role="list" class="aml-stages">
-          <li>
-            <h3 data-zh="存取管理">存取管理</h3>
-            <p data-zh="單一登入、獲准存取及角色權限。">單一登入、獲准存取及角色權限。</p>
-          </li>
-          <li>
-            <h3 data-zh="資料倉庫">資料倉庫</h3>
-            <p data-zh="以 Snowflake 等平台整理獲准用於調查的資料。">以 Snowflake 等平台整理獲准用於調查的資料。</p>
-          </li>
-          <li>
-            <h3 data-zh="Enterprise AI Database">Enterprise AI Database</h3>
-            <p data-zh="查找獲准參考資料及調查指引。">查找獲准參考資料及調查指引。</p>
-          </li>
-          <li>
-            <h3 data-zh="程序與範本">程序與範本</h3>
-            <p data-zh="統一調查理據、覆核及交接紀錄。">統一調查理據、覆核及交接紀錄。</p>
-          </li>
-        </ul>
-      </section>
-    </div>
-
+    <div id="system" role="region" aria-label="調查系統"><div class="workflow-map"><section class="map-lane"><h4>調查流程</h4><ol><li><strong>接收警報</strong><span>指定案件負責人。</span></li><li><strong>案件紀錄</strong><span>查閱過往報告，界定覆核期間。</span></li><li><strong>證據核實</strong><span>核對款項並追蹤交易對手。</span></li><li><strong>人工決策</strong><span>決定結案、升級或提交可疑交易報告。</span></li></ol></section><section class="map-lane"><h4>證據來源</h4><ol><li><strong>KYC 系統</strong><span>客戶背景與預期交易。</span></li><li><strong>支付紀錄</strong><span>轉帳金額及資金方向。</span></li><li><strong>鏈上追蹤</strong><span>錢包關聯及風險敞口路徑。</span></li><li><strong>篩查系統</strong><span>制裁、負面新聞及潛在匹配。</span></li></ol></section><section class="map-lane"><h4>覆核控制</h4><ol><li><strong>存取權限</strong><span>限制客戶資料存取。</span></li><li><strong>資料倉庫</strong><span>與獲准使用的紀錄核對。</span></li><li><strong>調查指引</strong><span>使用核准程序及範本。</span></li><li><strong>品質覆核</strong><span>核對理據並保存簽核紀錄。</span></li></ol></section></div></div>
     <div id="workflow" class="aml-workflow" role="region" aria-label="調查流程" data-zh-aria="調查流程" hidden="">
       <section class="aml-phase" aria-labelledby="aml-intake">
         <h2 id="aml-intake" data-zh="入案與範圍">入案與範圍</h2>
@@ -126,7 +59,7 @@
           </li>
           <li>
             <h3 data-zh="篩查覆核">篩查覆核</h3>
-            <p data-zh="覆核 ComplyAdvantage 等篩查結果，將未核實的命中轉交專責團隊。">覆核 ComplyAdvantage 等篩查結果，將未核實的命中轉交專責團隊。</p>
+            <p data-zh="覆核篩查結果，將未能核實的匹配交由專責團隊跟進。">覆核篩查結果，將未能核實的匹配交由專責團隊跟進。</p>
           </li>
           <li>
             <h3 data-zh="追蹤資金流">追蹤資金流</h3>

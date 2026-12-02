@@ -1,6 +1,6 @@
 'use strict';
 const $=s=>document.querySelector(s);
-let language=document.documentElement.lang==='zh-Hant'?'zh':'en',skill='crime';
+let language=document.documentElement.lang==='zh-Hant'?'zh':'en';
 const zh={navWork:'精選作品',navAbout:'關於我',navExperience:'工作經驗',navToolkit:'能力與工具',location:'加拿大 · 大多倫多地區',discipline:'合規 / AML / 風險',heroTitle:'讓複雜問題<br><em>變得清晰可行。</em>',heroDescription:'我的專長是 Compliance／AML／Risk，尤其是加密貨幣及區塊鏈營運。我結合這些實務經驗、數據分析與實用 AI，建立更清晰的調查及工作流程。',explore:'探索我的作品',meet:'認識 Jacky',heroFoot:'把 Crypto 合規、AML 與風險專業，轉化為實用系統。',scroll:'向下探索',workEyebrow:'精選作品',workTitle:'把想法<em>變成作品。</em>',demoNote:'獨立示範作品。所有展示個案、交易和市場數據均為合成示例。',demoAlertCount:'50,000 筆示範警報',amlDescription:'本示例展示採用人工覆核（human-in-the-loop）的反洗錢系統。從警報分流到整理證據，系統旨在自動處理大部分例行調查工作。獲授權的覆核人員會評估證據，並就結案、上報及是否提交可疑交易報告（STR）作最終決定。',amlProjectContact:'如想了解工作流程的細節，歡迎透過 LinkedIn 聯絡我。',amlPoint1:'L1 分流與 L2 調查隊列',amlPoint2:'證據核實、處置理據與人工品質覆核',amlPoint3:'交易監察、分析及須經批准的流程改進',caseStudy:'閱讀項目介紹',marketIntro:'市場研究工作區，展示交易時段摘要及多時段股票分析。',aboutEyebrow:'我的思考方式',aboutTitle:'關鍵問題是：<br><em>「證據告訴我們甚麼？」</em>',aboutLead:'我的核心專長是合規、AML 及風險管理，尤其專注於加密貨幣、區塊鏈營運與數碼資產。',aboutBody:'我的背景涵蓋支付、數碼資產、AML 調查及合規營運，曾處理複雜的 fiat／crypto 個案、KYC／KYB、加強盡職審查、監管報告及跨境支付流程。',aboutBody2:'我把這些經驗帶入系統設計：用數據提出更好的問題，以 AI 減少重複工作，並清楚保留證據、例外情況及人工判斷。',profileSource:'在 LinkedIn 閱讀我的專業背景',principle1:'先理解背景，再判斷。',principle1body:'警報是起點。交易模式、交易對手與客戶背景，都是評估的重要依據。',principle2:'讓推理可被覆核。',principle2body:'區分觀察、假設與缺失資料。結論需要經得起第二位分析員的檢視。',principle3:'讓自動化保留判斷。',principle3body:'圍繞分析員建立實用輔助，保留決策責任，明示不確定性。',experienceEyebrow:'專業經驗',experienceTitle:'建立於<em>實務的基礎。</em>',experience1:'複雜的 fiat 及加密貨幣調查、風險為本警報處置、STR 調查敘述、分析員指導，以及運用 SQL、Python 和安全 AI 環境改善工作流程。',experience2:'負責 fiat／crypto 的區塊鏈營運、合規、AML／ATF 及金融犯罪風險，涵蓋 MLRO 職責、KYC／KYB、EDD、制裁篩查、STR 報告及區塊鏈調查；亦包括協議研究、OTC 交易、流動性、結算及對賬，並與銀行、支付服務商及機構交易對手協調。',earlyTitle:'早期工作經驗',earlyCompany:'數碼資產 · 商業數據分析 · 財富管理',experience4:'獨立數碼資產 OTC 服務、運用 SQL／Python／Excel 作商業分析及儀表板，以及在香港的財務顧問經驗。',experienceSource:'經驗根據我的 LinkedIn 及本人更新整理。這裡的項目為獨立示範作品，不代表任何僱主系統或背書。',toolkitEyebrow:'專業範疇與工具',toolkitTitle:'專業深度。<br><em>技術探索。</em>',toolkitIntro:'我的核心專長是 Crypto 領域的合規、AML 及風險；數據分析、AI 與開發工具則支援這些專業。選擇一個範疇，了解其應用。',toolsSource:'專業能力根據 LinkedIn 背景整理；AI、雲端及企業工具亦包括本人自述的熟悉範疇。各項目介紹會獨立列明有文件支持的實作技術。',contactEyebrow:'保持聯繫',contactTitle:'好的問題，<br><em>值得深入交流。</em>',contactBody:'如果你關注 Crypto 合規、AML、區塊鏈營運或風險控制，歡迎交流如何以實務分析及科技支援這些工作。',connect:'在 LinkedIn 聯絡我',footerDemo:'所有項目例子均為 Demo 示範。',privacy:'私隱及 Demo 說明'};
 Object.assign(zh, {
   riskProjectCopy: '歷史回測比較固定配置、風險控制策略與固定現金配置。儀表板展示各策略的最大回撤、年化報酬與回撤走勢。',
@@ -34,13 +34,52 @@ Object.assign(zh,{independentLabel:'獨立項目',independentTitle:'股票市場
 zh.workTitle='反洗錢調查項目';
 Object.assign(zh,{"marketIntro": "這個研究工作區把交易時段摘要與一小時、四小時及日線圖並列，讓讀者判斷短線走勢是否獲較長時段的數據支持。", "riskProjectCopy": "我以歷史數據比較三種美股、美國國債與黃金配置方法：固定權重、按預期短缺調整風險，以及配置固定比例現金。回測呈現各方案的最大回撤與年化回報。", "marketDashboardCaption": "這是 2026 年 11 月 27 日交易時段的市場摘要，畫面持倉為示例。"});
 const english={};document.querySelectorAll('[data-i18n]').forEach(e=>english[e.dataset.i18n]=e.innerHTML);
-const skills={"crime": {"en": ["Compliance / AML / Risk", "Fiat & Crypto Compliance / AML / Fraud / Risk", "Compliance, AML/ATF and financial crime risk across crypto and fiat: on-chain fund tracing, wallet exposure, counterparty risk, transaction monitoring, KYC/KYB, EDD, sanctions, source-of-funds reviews and regulatory reporting.</p><p>I use Central 1 EFM and Interac OAS to investigate suspicious Interac e-Transfers.", "Professional experience in financial crime investigations and digital-asset operations."], "zh": ["Compliance／AML／Risk", "法幣與加密資產合規 / 反洗錢 / 詐騙調查 / 風險", "涵蓋 Crypto／Fiat 的合規、AML／ATF 及金融犯罪風險：鏈上資金追蹤、錢包敞口、交易對手風險、交易監察、KYC／KYB、EDD、制裁、資金來源審查與監管報告。</p><p>我使用 Central 1 EFM 和 Interac OAS 調查可疑的 Interac e-Transfers。", "金融犯罪調查及數碼資產營運的專業經驗。"]}, "operations": {"en": ["Blockchain operations", "Payments, OTC & settlement controls", "OTC digital-asset trading, blockchain transfers, fiat/crypto payment flows, liquidity and settlement. Investigate payment, trading and reconciliation exceptions, coordinating with banks, PSPs, liquidity partners and technical stakeholders.", "Operational troubleshooting, review controls, SOPs and escalation paths."], "zh": ["區塊鏈營運", "支付、OTC 與結算控制", "涵蓋 OTC 數碼資產交易、區塊鏈轉帳、fiat／crypto 支付、流動性及結算；處理支付、交易及對賬異常，並與銀行、PSP、流動性供應商及技術團隊協調。", "營運故障排查、覆核控制、SOP 及升級流程。"]}, "data": {"en": ["Data & analytics", "Transaction data, reconciliation & monitoring", "SQL, Python, Snowflake, dbt, Power BI, Preset and Excel for transaction validation, reconciliation analysis, dashboard reporting, exception monitoring and root-cause analysis. REST APIs, JSON and WebSocket support system-integration work.", "Tools and scope listed in the November 2026 CV."], "zh": ["數據與分析", "交易數據、對賬與監察", "使用 SQL、Python、Snowflake、dbt、Power BI、Preset 及 Excel，支援交易驗證、對賬分析、儀表板、異常監察及根因分析；REST API、JSON 及 WebSocket 支援系統整合工作。", "根據 2026 年 11 月 CV 所列工具及範疇。"]}, "ai": {"en": ["AI & RAG", "AI-assisted workflows with human oversight", "AI-agent-assisted investigation workflows, data extraction, evidence validation and case disposition, together with RFI, invoice and compliance process automation. Tools include Claude Code, Codex, Grok, Gemini and GitHub Copilot; RAG is a self-described area of familiarity.", "Workflow assistance preserves human oversight and decision quality."], "zh": ["AI 與 RAG", "保留人工覆核的 AI 輔助流程", "AI agent 輔助調查、資料抽取、證據驗證與個案處置，以及 RFI、發票及合規流程自動化。工具包括 Claude Code、Codex、Grok、Gemini 及 GitHub Copilot；RAG 為本人自述熟悉範疇。", "輔助流程保留人工覆核及決策品質。"]}, "build": {"en": ["Cloud & collaboration", "Cloud tools, issue tracking & technical coordination", "AWS, Google Cloud Platform and Oracle Cloud; Jira and Confluence for issue documentation and cross-functional coordination. Linux CLI fundamentals, structured troubleshooting and technical documentation support operational work.", "Project case studies separately document the implemented software stack."], "zh": ["雲端與協作", "雲端工具、問題追蹤及技術協調", "AWS、Google Cloud Platform 及 Oracle Cloud；使用 Jira／Confluence 記錄問題及跨團隊協調，並以 Linux CLI 基礎、結構化排查及技術文件支援營運。", "項目介紹會另行列明實際軟件架構。"]}};
-function renderSkill(){const d=skills[skill][language];$('#skill-buttons').innerHTML=Object.entries(skills).map(([id,v])=>`<button data-skill="${id}" aria-pressed="${skill===id}">${v[language][0]}</button>`).join('');$('#skill-detail').innerHTML=`<h3>${d[1]}</h3><p>${d[2]}</p><p class="skill-evidence">${d[3]}</p>`}
-function setLanguage(){document.documentElement.lang=language==='en'?'en':'zh-Hant';document.querySelectorAll('[data-i18n]').forEach(e=>e.innerHTML=language==='zh'?(zh[e.dataset.i18n]||english[e.dataset.i18n]):english[e.dataset.i18n]);$('#close-dialog').textContent=language==='en'?'Close':'關閉';renderSkill();}
+function setLanguage(){document.documentElement.lang=language==='en'?'en':'zh-Hant';document.querySelectorAll('[data-i18n]').forEach(e=>e.innerHTML=language==='zh'?(zh[e.dataset.i18n]||english[e.dataset.i18n]):english[e.dataset.i18n]);$('#close-dialog').textContent=language==='en'?'Close':'關閉';}
 function openPrivacy(){$('#case-content').innerHTML=language==='en'?'<h2>Privacy & demo notes</h2><p>This portfolio uses no analytics, advertising scripts or contact form. Interactive examples run locally in your browser and do not call AI or financial data providers.</p><p>The AML cases, counterparties, and transactions use synthetic data. Market research screenshots show saved application views. No real member data, client records or private source repositories are published here.</p><p>Professional experience is based on my November 2026 CV and updates, with further background on <a href="https://www.linkedin.com/in/jacky-huang-ca/" target="_blank" rel="noopener noreferrer">Jacky Huang’s LinkedIn profile</a>. Skills also include tools self-described by Jacky. Projects are independent and do not imply employer or vendor endorsement.</p>':'<h2>私隱及 Demo 說明</h2><p>本作品集沒有分析追蹤、廣告程式或聯絡表格。互動示例在瀏覽器本機運行，不會呼叫 AI 或金融數據供應商。</p><p>AML 個案、交易對手及交易採用合成資料。市場研究截圖則為應用程式中已擷取的畫面。沒有公開真實會員資料、客戶記錄或私人原始碼儲存庫。</p><p>專業經驗根據本人 2026 年 11 月 CV 及更新整理；技能亦包括本人自述的工具範疇。項目為獨立作品，不代表僱主或供應商背書。</p>';$('#case-dialog').showModal();$('#case-dialog').scrollTop=0;}
-document.addEventListener('click',e=>{const button=e.target.closest('button');if(!button)return;if(button.dataset.case==='privacy')openPrivacy();if(button.dataset.skill){skill=button.dataset.skill;renderSkill()}if(button.id==='close-dialog')$('#case-dialog').close();});
+document.addEventListener('click',e=>{const button=e.target.closest('button');if(!button)return;if(button.dataset.case==='privacy')openPrivacy();if(button.id==='close-dialog')$('#case-dialog').close();});
 $('#case-dialog').addEventListener('click',e=>{if(e.target===$('#case-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
 setLanguage();
 
 // Keep existing bookmarks working after moving the case study to its own page.
 if (location.hash === '#aml-case-study') location.replace('aml-case-study.html');
+
+const toolsViewport = document.querySelector('.tool-scroll');
+const toolsList = toolsViewport.querySelector('ul');
+const motionButton = document.getElementById('tool-motion');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+const duplicate = toolsList.cloneNode(true);
+duplicate.setAttribute('aria-hidden', 'true');
+toolsList.after(duplicate);
+let playing = !reducedMotion.matches;
+let visible = false;
+let frame = 0;
+let last = 0;
+let position = 0;
+
+function tick(time) {
+  const distance = toolsList.getBoundingClientRect().width;
+  if (distance > 0) {
+    position = (position + Math.min(time - last, 100) * .021) % distance;
+    toolsViewport.scrollLeft = position;
+  }
+  last = time;
+  frame = requestAnimationFrame(tick);
+}
+function updateMotion() {
+  cancelAnimationFrame(frame);
+  motionButton.hidden = false;
+  motionButton.textContent = language === 'zh' ? (playing ? '暫停' : '播放') : (playing ? 'Pause' : 'Play');
+  if (playing && visible && !document.hidden && !toolsViewport.matches(':hover,:focus-within')) {
+    position = toolsViewport.scrollLeft;
+    last = performance.now();
+    frame = requestAnimationFrame(tick);
+  }
+}
+motionButton.addEventListener('click', () => { playing = !playing; updateMotion(); });
+reducedMotion.addEventListener('change', () => { playing = !reducedMotion.matches; updateMotion(); });
+for (const event of ['mouseenter','mouseleave','focusin','focusout']) {
+  toolsViewport.addEventListener(event, () => requestAnimationFrame(updateMotion));
+}
+document.addEventListener('visibilitychange', updateMotion);
+new IntersectionObserver(entries => { visible = entries[0].isIntersecting; updateMotion(); }).observe(toolsViewport);
+updateMotion();
