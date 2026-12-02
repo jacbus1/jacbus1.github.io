@@ -46,3 +46,7 @@
 .stock-feature img {display:block;width:100%;height:auto;border-radius:.45rem}
 .stock-feature figcaption {margin-top:.6rem}
 @media(max-width:700px){.stock-feature {grid-template-columns:1fr;gap:1.25rem}}
+
+.recorded-dashboard { margin:0 0 1.5rem; scroll-margin-top:6rem; }
+.recorded-dashboard figcaption { font-weight:600; margin-bottom:.65rem; }
+.recorded-dashboard img { display:block; width:100%; max-width:70rem; height:auto; border-radius:.5rem; }
