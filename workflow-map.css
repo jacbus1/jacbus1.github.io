@@ -40,3 +40,9 @@
 @media (min-width: 821px) {
   #work .aml-public-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+.stock-feature { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:2rem;align-items:start }
+.stock-feature figure {margin:0}
+.stock-feature img {display:block;width:100%;height:auto;border-radius:.45rem}
+.stock-feature figcaption {margin-top:.6rem}
+@media(max-width:700px){.stock-feature {grid-template-columns:1fr;gap:1.25rem}}
