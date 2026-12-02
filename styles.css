@@ -272,3 +272,18 @@ p{font-size:1rem}.project-points,.market-details ul{font-size:1rem}.header nav,.
   .aml-actions a { justify-content:center; text-align:center; }
   .aml-actions .aml-linkedin { margin:0; }
 }
+
+.portfolio-home:not([data-palette="slate"]) { --bg:#090a0c; --panel:#15181c; --line:#48505a; background:var(--bg); }
+.portfolio-home:not([data-palette="slate"]) .header { background:#0c0e11f5; }
+.portfolio-home:not([data-palette="slate"]) .contact { background:#13161a; }
+#palette-toggle { padding:5px 10px; min-height:44px; border:1px solid var(--line); border-radius:6px; background:var(--panel); color:var(--ink); font:inherit; cursor:pointer; }
+#palette-toggle[aria-pressed="true"] { border-color:#aac6de; background:#33495f; }
+.aml-preview-link, .aml-preview-link picture, .aml-preview-link img { display:block; width:100%; height:auto; }
+@media(max-width:700px) {
+  .portfolio-home #work { display:flex; flex-direction:column; }
+  #work > .section-heading { order:0; }
+  #work > .featured-project { order:1; margin-bottom:24px; gap:20px; }
+  #work > .aml-case-study { order:2; }
+  .featured-project .image-caption { padding:10px 12px; gap:6px 12px; }
+  .featured-project .image-caption .overview-link { display:inline-flex; align-items:center; min-height:44px; }
+}
